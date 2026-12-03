@@ -47,6 +47,10 @@ export interface AppProject {
   /** Secondary product surface URL, if any */
   businessUrl?: string;
   status: ProjectStatus;
+  /** Overrides the default status pill (Pubblicata / TestFlight / In sviluppo). */
+  statusLabel?: string;
+  /** Visible label for `websiteUrl` when the default “Sito web” is too generic. */
+  websiteLinkLabel?: string;
   featured?: boolean;
   outcomes?: string[];
   architecture?: string;
@@ -215,6 +219,12 @@ export const siteConfig = {
       title: "Family Plus",
       description:
         "Organizer famiglia pensato per iPhone: Casa, Tavola, Memoria e La Famiglia — local-first via iCloud.",
+    },
+    {
+      year: "2026",
+      title: "Pet Lovers Club",
+      description:
+        "Web app gratuita e senza pubblicità: passaporto digitale, medaglietta QR e mappa di quartiere per chi vive con un animale.",
     },
     {
       year: "2026",
@@ -401,6 +411,36 @@ export const siteConfig = {
       featured: true,
     },
     {
+      id: "petloversclub",
+      name: "Pet Lovers Club",
+      tagline: "Web App · PWA · Community & Sicurezza Pet",
+      description:
+        "Web app gratuita e senza pubblicità per proteggere gli animali domestici e vivere il quartiere: passaporto digitale multi-specie con medaglietta QR salvavita, mappa in tempo reale di aree cani, pericoli e allarmi SOS, e community locale.",
+      outcomes: [
+        "Passaporto digitale e medaglietta QR salvavita",
+        "Mappa di quartiere, pericoli e SOS entro 5 km",
+        "Community locale riservata, gratis e senza pubblicità",
+      ],
+      architecture:
+        "PWA Next.js su Supabase (Auth, Postgres, RLS, Realtime). Mappa Leaflet / OpenStreetMap. Web Push per gli allarmi di zona. Nessun download obbligatorio, nessun abbonamento, nessuna pubblicità.",
+      icon: "/images/apps/petloversclub/icon.png",
+      screenshots: [],
+      technologies: [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase",
+        "Leaflet",
+        "Web Push API",
+        "PWA",
+      ],
+      websiteUrl: "https://petloversclub.it",
+      websiteLinkLabel: "petloversclub.it",
+      status: "published",
+      statusLabel: "Live · 100% Gratuita · Zero Pubblicità",
+      featured: true,
+    },
+    {
       id: "gynometrics",
       name: "GynoMetrics",
       tagline: "Fertilità femminile, chiarezza ogni giorno",
@@ -445,6 +485,7 @@ export const siteConfig = {
       "PreventivoRapido",
       "CieloStorie",
       "Family Plus",
+      "Pet Lovers Club",
       "App Store",
       "Software Developer Italia",
     ],

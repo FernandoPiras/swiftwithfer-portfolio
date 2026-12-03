@@ -6,7 +6,7 @@ import { motion, useReducedMotion } from "framer-motion";
 import type { AppProject } from "@/config/site";
 import { ButtonLink } from "@/components/layout/Header";
 import { PhoneFrame } from "@/components/ui/PhoneFrame";
-import { cn, getStatusLabel, getWebsiteLinkLabel, isInternalHref } from "@/lib/utils";
+import { cn, getProjectBadgeLabel, getWebsiteLinkLabel, isInternalHref } from "@/lib/utils";
 import { EASE_OUT_SOFT, MOTION } from "@/lib/motion";
 
 interface AppCardProps {
@@ -102,7 +102,7 @@ export function AppCard({ app }: AppCardProps) {
                     statusStyles[app.status],
                   )}
                 >
-                  {getStatusLabel(app.status)}
+                  {getProjectBadgeLabel(app.status, app.statusLabel)}
                 </span>
               </div>
               <p className="mt-1.5 text-sm font-medium leading-snug text-accent">
@@ -172,7 +172,7 @@ export function AppCard({ app }: AppCardProps) {
                 variant="ghost"
                 className="w-full sm:w-auto"
               >
-                {getWebsiteLinkLabel(app.websiteUrl)}
+                {app.websiteLinkLabel ?? getWebsiteLinkLabel(app.websiteUrl)}
               </ButtonLink>
             ) : null}
             {app.businessUrl ? (

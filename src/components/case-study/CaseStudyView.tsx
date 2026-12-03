@@ -19,7 +19,7 @@ import {
   FAMILYPLUS_SUPPORT_PATH,
   FAMILYPLUS_TERMS_PATH,
 } from "@/config/familyplus-legal-paths";
-import { cn, getStatusLabel, getWebsiteLinkLabel, isInternalHref } from "@/lib/utils";
+import { cn, getProjectBadgeLabel, getWebsiteLinkLabel, isInternalHref } from "@/lib/utils";
 import { EASE_OUT_SOFT, MOTION } from "@/lib/motion";
 
 interface CaseStudyViewProps {
@@ -319,7 +319,7 @@ export function CaseStudyView({ study, app }: CaseStudyViewProps) {
                     statusStyles[app.status],
                   )}
                 >
-                  {getStatusLabel(app.status)}
+                  {getProjectBadgeLabel(app.status, app.statusLabel)}
                 </span>
               </div>
               {app.wordmark ? (
@@ -407,10 +407,16 @@ export function CaseStudyView({ study, app }: CaseStudyViewProps) {
                   <ButtonLink
                     href={app.websiteUrl}
                     external={!isInternalHref(app.websiteUrl)}
-                    variant="secondary"
+                    variant={
+                      !app.appStoreUrl &&
+                      !app.demoVideo &&
+                      !isInternalHref(app.websiteUrl)
+                        ? undefined
+                        : "secondary"
+                    }
                     className="w-full sm:w-auto"
                   >
-                    {getWebsiteLinkLabel(app.websiteUrl)}
+                    {app.websiteLinkLabel ?? getWebsiteLinkLabel(app.websiteUrl)}
                   </ButtonLink>
                 ) : null}
                 {app.businessUrl ? (
@@ -748,6 +754,15 @@ export function CaseStudyView({ study, app }: CaseStudyViewProps) {
                   className="w-full sm:w-auto"
                 >
                   App Store
+                </ButtonLink>
+              ) : app.websiteUrl && !isInternalHref(app.websiteUrl) ? (
+                <ButtonLink
+                  href={app.websiteUrl}
+                  external
+                  variant="secondary"
+                  className="w-full sm:w-auto"
+                >
+                  {app.websiteLinkLabel ?? getWebsiteLinkLabel(app.websiteUrl)}
                 </ButtonLink>
               ) : null}
             </div>

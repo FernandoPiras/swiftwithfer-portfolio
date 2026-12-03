@@ -40,7 +40,22 @@ function buildAppSchema(app: AppProject, siteUrl: string, position?: number) {
     };
   }
 
-  if (app.appStoreUrl) {
+  const isWebProduct =
+    !app.appStoreUrl && Boolean(app.websiteUrl?.startsWith("http"));
+
+  if (isWebProduct && app.websiteUrl) {
+    base["@type"] = "WebApplication";
+    base.applicationCategory = "LifestyleApplication";
+    base.operatingSystem = "Web";
+    base.url = app.websiteUrl;
+    base.browserRequirements = "Requires JavaScript. Requires HTML5.";
+    base.offers = {
+      "@type": "Offer",
+      price: "0",
+      priceCurrency: "EUR",
+      url: app.websiteUrl,
+    };
+  } else if (app.appStoreUrl) {
     base.offers = {
       "@type": "Offer",
       price: "0",

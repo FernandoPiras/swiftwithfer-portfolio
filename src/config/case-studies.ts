@@ -37,7 +37,8 @@ export interface CaseStudyContent {
     | "gynometrics"
     | "preventivorapido"
     | "cielostorie"
-    | "familyplus";
+    | "familyplus"
+    | "petloversclub";
   /** One-line positioning for the case study hero */
   positioning: string;
   problem: string;
@@ -588,6 +589,109 @@ export const caseStudies: CaseStudyContent[] = [
     ],
     seoDescription:
       "Family Plus v1.1.3 su App Store: organizer famiglia pensato per iPhone. Casa, Tavola, Memoria, Bilancio, La Famiglia — local-first, CloudKit, gratis, privacy-first.",
+  },
+  {
+    slug: "petloversclub",
+    appId: "petloversclub",
+    ogImage: "/images/apps/petloversclub/og.png",
+    positioning:
+      "Un unico spazio gratuito, aperto dal browser, per la sicurezza quotidiana di cani, gatti e altri animali domestici — senza download obbligatori e senza abbonamenti.",
+    problem:
+      "Riunire in un unico spazio gratuito e immediato dal browser (senza download obbligatori né abbonamenti) gli strumenti essenziali per la sicurezza quotidiana di cani, gatti e altri animali domestici.",
+    solution:
+      "Pet Lovers Club mette passaporto, mappa di quartiere e community nello stesso posto. Si apre da petloversclub.it, funziona come PWA e resta gratuito, senza pubblicità.",
+    architecture:
+      "Next.js e TypeScript, UI Tailwind, dati su Supabase (Auth, Postgres, RLS, Realtime), mappa Leaflet su OpenStreetMap, allarmi con Web Push API, installabile come PWA.",
+    architectureFlow: [
+      "Browser / PWA",
+      "Next.js",
+      "Supabase",
+      "Mappa & QR",
+      "Web Push",
+      "Community",
+    ],
+    features: [
+      "Passaporto digitale multi-specie e medaglietta QR salvavita",
+      "Mappa di quartiere in tempo reale, pericoli e allarmi SOS",
+      "Community locale riservata tra proprietari della stessa zona",
+    ],
+    featureGroups: [
+      {
+        title: "Passaporto Digitale & Medaglietta QR Salvavita",
+        description:
+          "Scheda medica consultabile anche offline e QR Code per il collare con invio immediato della posizione GPS su WhatsApp da parte di chi trova l'animale.",
+        items: [],
+      },
+      {
+        title: "Mappa di Quartiere in Tempo Reale",
+        description:
+          "Aree sgambamento cani e parchi dinamici in tutta Italia, check-in live, segnalazioni di pericoli (bocconi avvelenati, forasacchi) e allarmi SOS con notifiche push entro 5 km.",
+        items: [],
+      },
+      {
+        title: "Community Locale Riservata (Il Club)",
+        description:
+          "Bacheca protetta per confrontarsi e conoscersi tra proprietari della stessa zona.",
+        items: [],
+      },
+    ],
+    decisions: [
+      {
+        title: "PWA, non un altro download",
+        reason:
+          "Gli strumenti di sicurezza devono aprirsi subito dal browser, anche da chi trova l'animale e non ha l'app.",
+      },
+      {
+        title: "Supabase con RLS",
+        reason:
+          "Auth, Postgres e Realtime con regole per tenere la community di zona riservata.",
+      },
+      {
+        title: "Leaflet e OpenStreetMap",
+        reason:
+          "Mappa viva di aree cani, pericoli e SOS, senza vincolare il prodotto a un SDK proprietario.",
+      },
+      {
+        title: "Web Push entro 5 km",
+        reason:
+          "L'allarme arriva a chi è davvero vicino, non a una lista generica.",
+      },
+      {
+        title: "Gratis e senza pubblicità",
+        reason:
+          "La sicurezza di un animale non può dipendere da un abbonamento o da un banner.",
+      },
+    ],
+    productTimeline: [...PRODUCT_TIMELINE],
+    qualitySignals: [
+      "Live su petloversclub.it",
+      "100% gratuita",
+      "Zero pubblicità",
+      "PWA",
+      "Realtime",
+    ],
+    capabilities: ["PWA", "Realtime", "Web Push", "Privacy", "Offline"],
+    challenges: [
+      "Rendere il passaporto utile anche offline, quando il ritrovamento avviene senza rete stabile",
+      "Tenere la mappa aggiornata senza rumore: aree cani, pericoli e SOS nello stesso sguardo",
+      "Limitare la community a chi vive la stessa zona, senza trasformarla in un social aperto",
+      "Far arrivare l'allarme solo nel raggio che conta, entro 5 km",
+    ],
+    results: [
+      "Prodotto live, apribile dal browser, senza download obbligatorio",
+      "Passaporto digitale multi-specie e QR da collare con posizione su WhatsApp",
+      "Mappa di quartiere con pericoli, check-in e SOS",
+      "Community locale gratuita e senza pubblicità",
+    ],
+    trustSignals: [
+      "Live",
+      "100% gratuita",
+      "Zero pubblicità",
+      "PWA",
+      "QR salvavita",
+    ],
+    seoDescription:
+      "Case study Pet Lovers Club: web app PWA gratuita e senza pubblicità. Passaporto digitale, medaglietta QR salvavita, mappa di quartiere e community locale su petloversclub.it.",
   },
   {
     slug: "gynometrics",
