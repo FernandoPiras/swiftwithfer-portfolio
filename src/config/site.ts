@@ -224,7 +224,7 @@ export const siteConfig = {
       year: "2026",
       title: "Pet Lovers Club",
       description:
-        "Web app gratuita e senza pubblicità: passaporto digitale, medaglietta QR e mappa di quartiere per chi vive con un animale.",
+        "Piattaforma nazionale Made in Italy: passaporto QR, mappa aree cani e Club — gratuita, senza pubblicità, dal browser.",
     },
     {
       year: "2026",
@@ -415,16 +415,25 @@ export const siteConfig = {
       name: "Pet Lovers Club",
       tagline: "Web App · PWA · Community & Sicurezza Pet",
       description:
-        "Web app gratuita e senza pubblicità per proteggere gli animali domestici e vivere il quartiere: passaporto digitale multi-specie con medaglietta QR salvavita, mappa in tempo reale di aree cani, pericoli e allarmi SOS, e community locale.",
+        "Piattaforma nazionale Made in Italy, gratuita e senza pubblicità: passaporto sanitario digitale multi-specie con targhetta QR salvavita da collare (2,8 cm), mappa con oltre 2.500 aree cani italiane, pericoli e SOS entro 5 km, e Club con filtro città — dal browser, anche come PWA.",
       outcomes: [
-        "Passaporto digitale e medaglietta QR salvavita",
-        "Mappa di quartiere, pericoli e SOS entro 5 km",
-        "Community locale riservata, gratis e senza pubblicità",
+        "Live · Made in Italy · 100% gratuita · Zero pubblicità",
+        "Oltre 2.500 aree cani italiane in cache locale a 0 ms",
+        "Apple, Google ed Email · IT EN ES FR DE · GDPR",
       ],
       architecture:
-        "PWA Next.js su Supabase (Auth, Postgres, RLS, Realtime). Mappa Leaflet / OpenStreetMap. Web Push per gli allarmi di zona. Nessun download obbligatorio, nessun abbonamento, nessuna pubblicità.",
+        "PWA Next.js + TypeScript + Tailwind. Supabase (Auth, Postgres, RLS, Realtime) con cache locale della mappa nazionale. Leaflet / OpenStreetMap. Web Push per SOS entro 5 km. Accesso Apple, Google ed Email. Multilingua IT/EN/ES/FR/DE.",
       icon: "/images/apps/petloversclub/icon.png",
-      screenshots: [],
+      screenshots: [
+        "/images/apps/petloversclub/screenshot-1.png",
+        "/images/apps/petloversclub/screenshot-2.png",
+        "/images/apps/petloversclub/screenshot-3.png",
+      ],
+      screenshotAlts: [
+        "Pet Lovers Club — Welcome su iPhone: QR gratis e PWA",
+        "Pet Lovers Club — Mappa nazionale aree cani, pericoli e SOS",
+        "Pet Lovers Club — Passaporto digitale multi-specie",
+      ],
       technologies: [
         "Next.js",
         "TypeScript",
@@ -435,7 +444,7 @@ export const siteConfig = {
         "PWA",
       ],
       websiteUrl: "https://petloversclub.it",
-      websiteLinkLabel: "petloversclub.it",
+      websiteLinkLabel: "Visita Pet Lovers Club →",
       status: "published",
       statusLabel: "Live · 100% Gratuita · Zero Pubblicità",
       featured: true,
