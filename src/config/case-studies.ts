@@ -598,11 +598,11 @@ export const caseStudies: CaseStudyContent[] = [
     positioning:
       "Piattaforma nazionale Made in Italy, aperta dal browser: passaporto sanitario digitale, targhetta QR salvavita e mappa di sicurezza — gratuita, senza pubblicità e senza download obbligatorio.",
     problem:
-      "Chi vive con un cane, un gatto o un altro animale ha bisogno di strumenti di sicurezza immediati: una scheda sanitaria sempre con sé, una medaglietta che funzioni anche se chi trova l’animale non ha la stessa app, e una mappa nazionale di aree cani, pericoli e SOS — senza abbonamenti né pubblicità.",
+      "Chi vive con un cane, un gatto o un altro animale ha bisogno di strumenti di sicurezza immediati: una scheda sanitaria sempre con sé, una medaglietta che funzioni anche se chi trova l’animale non ha la stessa app, e una mappa nazionale di aree cani, canili/rifugi, pericoli e SOS — senza abbonamenti né pubblicità.",
     solution:
       "Pet Lovers Club riunisce passaporto, mappa e Club in un’unica PWA su petloversclub.it. Si apre subito dal browser, si installa sulla Home e resta gratuita, GDPR compliant e multilingua (IT, EN, ES, FR, DE).",
     architecture:
-      "Next.js e TypeScript, UI Tailwind, dati su Supabase (Auth, Postgres, RLS, Realtime) con dump nazionale delle aree cani in cache locale a 0 ms, mappa Leaflet su OpenStreetMap, Web Push per gli allarmi entro 5 km, accesso Apple / Google / Email, installabile come PWA.",
+      "Next.js e TypeScript, UI Tailwind, dati su Supabase (Auth, Postgres, RLS, Realtime) con dump nazionale di aree cani e canili/gattili/rifugi in cache locale a 0 ms, mappa Leaflet su OpenStreetMap, Web Push per gli allarmi entro 5 km, accesso Apple / Google / Email, installabile come PWA.",
     architectureFlow: [
       "Browser / PWA",
       "Next.js",
@@ -616,7 +616,7 @@ export const caseStudies: CaseStudyContent[] = [
       "Targhetta QR salvavita da collare (2,8 cm) ad alta risoluzione",
       "Posizione GPS immediata su WhatsApp alla scansione",
       "Promemoria vaccini esportabili su calendario (.ics)",
-      "Oltre 2.500 aree cani italiane caricate istantaneamente",
+      "Oltre 2.500 aree cani e più di 700 canili/rifugi a 0 ms",
       "Pericoli, check-in al parco e SOS entro 5 km con Web Push",
       "Club con filtro città/comune e accesso Apple, Google ed Email",
       "PWA installabile · GDPR · IT EN ES FR DE",
@@ -631,7 +631,7 @@ export const caseStudies: CaseStudyContent[] = [
       {
         title: "Mappa Nazionale & Sicurezza sul Territorio",
         description:
-          "Oltre 2.500 aree cani italiane caricate istantaneamente a 0 ms (Supabase + caching locale), più parchi esplorabili città per città. Segnalazioni di pericoli in zona, check-in al parco e allarmi SOS entro 5 km con notifiche Web Push.",
+          "Oltre 2.500 aree cani e più di 700 canili, gattili e rifugi italiani caricati istantaneamente a 0 ms (Supabase + caching locale), più parchi esplorabili città per città. Segnalazioni di pericoli in zona, check-in al parco e allarmi SOS entro 5 km con notifiche Web Push.",
         items: [],
       },
       {
@@ -659,12 +659,12 @@ export const caseStudies: CaseStudyContent[] = [
       {
         title: "Mappa nazionale",
         description:
-          "Aree cani, parchi, pericoli, check-in e SOS — Leaflet su OpenStreetMap.",
+          "Aree cani, canili/rifugi, parchi, pericoli, check-in e SOS — Leaflet su OpenStreetMap.",
         layout: "hero",
         images: [
           {
             src: "/images/apps/petloversclub/screenshot-2.png",
-            alt: "Pet Lovers Club — Mappa del quartiere su iPhone",
+            alt: "Pet Lovers Club — Mappa nazionale: aree cani, canili/rifugi e SOS",
             caption: "Mappa",
             device: "iphone",
           },
@@ -694,7 +694,7 @@ export const caseStudies: CaseStudyContent[] = [
       {
         title: "Dump nazionale + cache locale a 0 ms",
         reason:
-          "Le aree cani italiane devono apparire subito, anche prima della rete, con Supabase e cache sul dispositivo.",
+          "Aree cani e canili/gattili/rifugi italiani devono apparire subito, anche prima della rete, con Supabase e cache sul dispositivo.",
       },
       {
         title: "Supabase con RLS",
@@ -725,14 +725,14 @@ export const caseStudies: CaseStudyContent[] = [
     capabilities: ["PWA", "Realtime", "Web Push", "Offline", "Privacy", "i18n"],
     challenges: [
       "Rendere il passaporto utile offline e la targhetta stampabile a 2,8 cm",
-      "Servire una mappa nazionale di aree cani senza latenza percepita",
+      "Servire una mappa nazionale di aree cani e rifugi senza latenza percepita",
       "Limitare SOS e Club al raggio e alla città che contano, senza spam nazionale",
       "Tenere Apple, Google ed Email coerenti con GDPR e multilanguage",
     ],
     results: [
       "Prodotto live nazionale su petloversclub.it, senza download obbligatorio",
       "Passaporto multi-specie, QR da collare 2,8 cm, WhatsApp GPS e promemoria .ics",
-      "Oltre 2.500 aree cani italiane in cache locale a 0 ms, con pericoli e SOS entro 5 km",
+      "Oltre 2.500 aree cani e più di 700 canili/rifugi italiani in cache locale a 0 ms, con pericoli e SOS entro 5 km",
       "Club con filtro città/comune, PWA, GDPR e cinque lingue",
     ],
     trustSignals: [
@@ -745,7 +745,7 @@ export const caseStudies: CaseStudyContent[] = [
       "QR 2,8 cm",
     ],
     seoDescription:
-      "Pet Lovers Club — case study: PWA nazionale Made in Italy, gratuita e senza pubblicità. Passaporto sanitario digitale, targhetta QR 2,8 cm, oltre 2.500 aree cani, SOS entro 5 km e Club su petloversclub.it.",
+      "Pet Lovers Club — case study: PWA nazionale Made in Italy, gratuita e senza pubblicità. Passaporto sanitario digitale, targhetta QR 2,8 cm, oltre 2.500 aree cani e più di 700 canili/rifugi, SOS entro 5 km e Club su petloversclub.it.",
   },
   {
     slug: "gynometrics",
