@@ -4,13 +4,17 @@ import { AppCard } from "@/components/ui/AppCard";
 import { Reveal } from "@/components/ui/Reveal";
 import { Section } from "@/components/ui/Section";
 import { Stats } from "@/components/sections/Stats";
+import { getPetLoversClubSocialProofLabel } from "@/lib/petloversclub-stats";
 
 const FEATURED_APP_ID = "andrometrics";
 
 /** Atto IV — Corpo di lavoro. Credibilità + altri prodotti come conseguenze del metodo. */
-export function ProductBody() {
+export async function ProductBody() {
   const bodyApps = siteConfig.apps.filter((app) => app.id !== FEATURED_APP_ID);
   const catalogLabel = siteConfig.apps.map((app) => app.name).join(" · ");
+  const petLoversSocialProof = bodyApps.some((app) => app.id === "petloversclub")
+    ? await getPetLoversClubSocialProofLabel()
+    : null;
 
   return (
     <Section
@@ -46,7 +50,13 @@ export function ProductBody() {
 
       <div className="space-y-24 sm:space-y-32 md:space-y-40">
         {bodyApps.map((app) => (
-          <AppCard key={app.id} app={app} />
+          <AppCard
+            key={app.id}
+            app={app}
+            socialProofLabel={
+              app.id === "petloversclub" ? petLoversSocialProof : null
+            }
+          />
         ))}
       </div>
 

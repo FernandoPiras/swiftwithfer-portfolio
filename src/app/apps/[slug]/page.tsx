@@ -9,6 +9,7 @@ import {
 } from "@/config/case-studies";
 import { siteConfig } from "@/config/site";
 import { buildCaseStudyJsonLd } from "@/lib/json-ld";
+import { getPetLoversClubSocialProofLabel } from "@/lib/petloversclub-stats";
 import { createCaseStudyMetadata } from "@/lib/seo-metadata";
 
 const CaseStudyView = dynamic(() =>
@@ -50,6 +51,10 @@ export default async function CaseStudyPage({ params }: PageProps) {
   if (!app) notFound();
 
   const jsonLd = buildCaseStudyJsonLd(app, slug, study.seoDescription);
+  const socialProofLabel =
+    app.id === "petloversclub"
+      ? await getPetLoversClubSocialProofLabel()
+      : null;
 
   return (
     <>
@@ -59,7 +64,11 @@ export default async function CaseStudyPage({ params }: PageProps) {
       />
       <Header />
       <main id="main-content">
-        <CaseStudyView study={study} app={app} />
+        <CaseStudyView
+          study={study}
+          app={app}
+          socialProofLabel={socialProofLabel}
+        />
       </main>
       <Footer />
     </>

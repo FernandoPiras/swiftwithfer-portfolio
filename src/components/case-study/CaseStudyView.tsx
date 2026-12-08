@@ -12,6 +12,7 @@ import { AppDemoVideo } from "@/components/ui/AppDemoVideo";
 import { AppStoreReviews } from "@/components/ui/AppStoreReviews";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { FlowSteps } from "@/components/ui/FlowSteps";
+import { PetLoversClubSocialProof } from "@/components/ui/PetLoversClubSocialProof";
 import { PhoneFrame } from "@/components/ui/PhoneFrame";
 import {
   FAMILYPLUS_DELETE_DATA_PATH,
@@ -25,6 +26,8 @@ import { EASE_OUT_SOFT, MOTION } from "@/lib/motion";
 interface CaseStudyViewProps {
   study: CaseStudyContent;
   app: AppProject;
+  /** Pre-thresholded social proof label (null/undefined → hidden). */
+  socialProofLabel?: string | null;
 }
 
 function Reveal({
@@ -263,7 +266,11 @@ function ProductLegalLinks({ appId }: { appId: CaseStudyContent["appId"] }) {
   );
 }
 
-export function CaseStudyView({ study, app }: CaseStudyViewProps) {
+export function CaseStudyView({
+  study,
+  app,
+  socialProofLabel = null,
+}: CaseStudyViewProps) {
   const statusStyles = {
     published: "bg-emerald-500/12 text-emerald-700 dark:text-emerald-400",
     beta: "bg-amber-500/12 text-amber-700 dark:text-amber-400",
@@ -404,20 +411,27 @@ export function CaseStudyView({ study, app }: CaseStudyViewProps) {
                   </ButtonLink>
                 ) : null}
                 {app.websiteUrl ? (
-                  <ButtonLink
-                    href={app.websiteUrl}
-                    external={!isInternalHref(app.websiteUrl)}
-                    variant={
-                      !app.appStoreUrl &&
-                      !app.demoVideo &&
-                      !isInternalHref(app.websiteUrl)
-                        ? undefined
-                        : "secondary"
-                    }
-                    className="w-full sm:w-auto"
-                  >
-                    {app.websiteLinkLabel ?? getWebsiteLinkLabel(app.websiteUrl)}
-                  </ButtonLink>
+                  <div className="flex w-full flex-col items-stretch gap-2 sm:w-auto sm:flex-row sm:items-center">
+                    <ButtonLink
+                      href={app.websiteUrl}
+                      external={!isInternalHref(app.websiteUrl)}
+                      variant={
+                        !app.appStoreUrl &&
+                        !app.demoVideo &&
+                        !isInternalHref(app.websiteUrl)
+                          ? undefined
+                          : "secondary"
+                      }
+                      className="w-full sm:w-auto"
+                    >
+                      {app.websiteLinkLabel ??
+                        getWebsiteLinkLabel(app.websiteUrl)}
+                    </ButtonLink>
+                    <PetLoversClubSocialProof
+                      label={socialProofLabel}
+                      className="justify-center sm:justify-start"
+                    />
+                  </div>
                 ) : null}
                 {app.businessUrl ? (
                   <ButtonLink
@@ -756,14 +770,20 @@ export function CaseStudyView({ study, app }: CaseStudyViewProps) {
                   App Store
                 </ButtonLink>
               ) : app.websiteUrl && !isInternalHref(app.websiteUrl) ? (
-                <ButtonLink
-                  href={app.websiteUrl}
-                  external
-                  variant="secondary"
-                  className="w-full sm:w-auto"
-                >
-                  {app.websiteLinkLabel ?? getWebsiteLinkLabel(app.websiteUrl)}
-                </ButtonLink>
+                <div className="flex w-full flex-col items-stretch gap-2 sm:w-auto sm:flex-row sm:items-center">
+                  <ButtonLink
+                    href={app.websiteUrl}
+                    external
+                    variant="secondary"
+                    className="w-full sm:w-auto"
+                  >
+                    {app.websiteLinkLabel ?? getWebsiteLinkLabel(app.websiteUrl)}
+                  </ButtonLink>
+                  <PetLoversClubSocialProof
+                    label={socialProofLabel}
+                    className="justify-center sm:justify-start"
+                  />
+                </div>
               ) : null}
             </div>
           </GlassCard>

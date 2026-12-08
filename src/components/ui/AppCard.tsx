@@ -5,6 +5,7 @@ import { useId, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import type { AppProject } from "@/config/site";
 import { ButtonLink } from "@/components/layout/Header";
+import { PetLoversClubSocialProof } from "@/components/ui/PetLoversClubSocialProof";
 import { PhoneFrame } from "@/components/ui/PhoneFrame";
 import { cn, getProjectBadgeLabel, getWebsiteLinkLabel, isInternalHref } from "@/lib/utils";
 import { EASE_OUT_SOFT, MOTION } from "@/lib/motion";
@@ -12,6 +13,8 @@ import { EASE_OUT_SOFT, MOTION } from "@/lib/motion";
 interface AppCardProps {
   app: AppProject;
   index?: number;
+  /** Pre-thresholded social proof label (null/undefined → hidden). */
+  socialProofLabel?: string | null;
 }
 
 const statusStyles = {
@@ -22,7 +25,7 @@ const statusStyles = {
 
 const VISIBLE_TECH = 5;
 
-export function AppCard({ app }: AppCardProps) {
+export function AppCard({ app, socialProofLabel = null }: AppCardProps) {
   const [activeScreenshot, setActiveScreenshot] = useState(0);
   const reduceMotion = useReducedMotion();
   const tabId = useId();
@@ -166,14 +169,20 @@ export function AppCard({ app }: AppCardProps) {
               </ButtonLink>
             ) : null}
             {app.websiteUrl ? (
-              <ButtonLink
-                href={app.websiteUrl}
-                external={!isInternalHref(app.websiteUrl)}
-                variant="ghost"
-                className="w-full sm:w-auto"
-              >
-                {app.websiteLinkLabel ?? getWebsiteLinkLabel(app.websiteUrl)}
-              </ButtonLink>
+              <div className="flex w-full flex-col items-stretch gap-2 sm:w-auto sm:flex-row sm:items-center">
+                <ButtonLink
+                  href={app.websiteUrl}
+                  external={!isInternalHref(app.websiteUrl)}
+                  variant="ghost"
+                  className="w-full sm:w-auto"
+                >
+                  {app.websiteLinkLabel ?? getWebsiteLinkLabel(app.websiteUrl)}
+                </ButtonLink>
+                <PetLoversClubSocialProof
+                  label={socialProofLabel}
+                  className="justify-center sm:justify-start"
+                />
+              </div>
             ) : null}
             {app.businessUrl ? (
               <ButtonLink
