@@ -224,7 +224,7 @@ export const siteConfig = {
       year: "2026",
       title: "Pet Lovers Club",
       description:
-        "Piattaforma nazionale Made in Italy: passaporto QR, mappa aree cani e rifugi, Club — gratuita, senza pubblicità, dal browser.",
+        "Piattaforma nazionale Made in Italy: passaporto QR, Diario Salute/PDF, mappa aree cani, rifugi e veterinari H24, Club — gratuita, senza pubblicità, dal browser.",
     },
     {
       year: "2026",
@@ -415,14 +415,14 @@ export const siteConfig = {
       name: "Pet Lovers Club",
       tagline: "Web App · PWA · Community & Sicurezza Pet",
       description:
-        "Piattaforma nazionale Made in Italy, gratuita e senza pubblicità: passaporto sanitario digitale multi-specie con targhetta QR salvavita da collare (2,8 cm), mappa con oltre 2.500 aree cani e più di 700 canili, gattili e rifugi italiani, pericoli e SOS entro 5 km, e Club con filtro città — dal browser, anche come PWA.",
+        "Piattaforma nazionale Made in Italy, gratuita e senza pubblicità: passaporto sanitario digitale multi-specie con targhetta QR salvavita da collare (2,8 cm), Diario Salute & Peso con esportazione Scheda PDF Veterinario, mappa con oltre 2.500 aree cani, più di 700 canili/gattili/rifugi e oltre 2.200 ambulatori veterinari e cliniche Pronto Soccorso H24 italiani a 0 ms, pericoli e SOS entro 5 km, e Club con filtro città — dal browser, anche come PWA.",
       outcomes: [
         "Live · Made in Italy · 100% gratuita · Zero pubblicità",
-        "Oltre 2.500 aree cani e più di 700 rifugi italiani a 0 ms",
-        "Apple, Google ed Email · IT EN ES FR DE · GDPR",
+        "Aree cani, rifugi e oltre 2.200 veterinari H24 a 0 ms",
+        "Diario Salute & Peso · Scheda PDF Veterinario · GDPR",
       ],
       architecture:
-        "PWA Next.js + TypeScript + Tailwind. Supabase (Auth, Postgres, RLS, Realtime) con cache locale della mappa nazionale (aree cani + canili/rifugi). Leaflet / OpenStreetMap. Web Push per SOS entro 5 km. Accesso Apple, Google ed Email. Multilingua IT/EN/ES/FR/DE.",
+        "PWA Next.js + TypeScript + Tailwind. Supabase (Auth, Postgres, RLS, Realtime) con cache locale della mappa nazionale (aree cani + canili/rifugi + ambulatori veterinari/PS H24). Leaflet / OpenStreetMap. Web Push per SOS entro 5 km. Accesso Apple, Google ed Email. Multilingua IT/EN/ES/FR/DE.",
       icon: "/images/apps/petloversclub/icon.png",
       screenshots: [
         "/images/apps/petloversclub/screenshot-1.png",
@@ -431,8 +431,8 @@ export const siteConfig = {
       ],
       screenshotAlts: [
         "Pet Lovers Club — Welcome su iPhone: QR gratis e PWA",
-        "Pet Lovers Club — Mappa nazionale aree cani, canili/rifugi, pericoli e SOS",
-        "Pet Lovers Club — Passaporto digitale multi-specie",
+        "Pet Lovers Club — Mappa nazionale aree cani, rifugi, veterinari H24 e SOS",
+        "Pet Lovers Club — Passaporto digitale con Diario Salute e PDF Veterinario",
       ],
       technologies: [
         "Next.js",

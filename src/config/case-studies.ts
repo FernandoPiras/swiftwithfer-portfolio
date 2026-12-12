@@ -596,13 +596,13 @@ export const caseStudies: CaseStudyContent[] = [
     ogImage: "/images/apps/petloversclub/og.png",
     presentation: "product",
     positioning:
-      "Piattaforma nazionale Made in Italy, aperta dal browser: passaporto sanitario digitale, targhetta QR salvavita e mappa di sicurezza — gratuita, senza pubblicità e senza download obbligatorio.",
+      "Piattaforma nazionale Made in Italy, aperta dal browser: passaporto sanitario digitale con Diario Salute & Peso e Scheda PDF Veterinario, targhetta QR salvavita e mappa di sicurezza — gratuita, senza pubblicità e senza download obbligatorio.",
     problem:
-      "Chi vive con un cane, un gatto o un altro animale ha bisogno di strumenti di sicurezza immediati: una scheda sanitaria sempre con sé, una medaglietta che funzioni anche se chi trova l’animale non ha la stessa app, e una mappa nazionale di aree cani, canili/rifugi, pericoli e SOS — senza abbonamenti né pubblicità.",
+      "Chi vive con un cane, un gatto o un altro animale ha bisogno di strumenti di sicurezza immediati: una scheda sanitaria sempre con sé (anche da portare dal veterinario), una medaglietta che funzioni anche se chi trova l’animale non ha la stessa app, e una mappa nazionale di aree cani, canili/rifugi, ambulatori veterinari, Pronto Soccorso H24, pericoli e SOS — senza abbonamenti né pubblicità.",
     solution:
-      "Pet Lovers Club riunisce passaporto, mappa e Club in un’unica PWA su petloversclub.it. Si apre subito dal browser, si installa sulla Home e resta gratuita, GDPR compliant e multilingua (IT, EN, ES, FR, DE).",
+      "Pet Lovers Club riunisce passaporto (con Diario Salute & Peso ed esportazione Scheda PDF Veterinario), mappa e Club in un’unica PWA su petloversclub.it. Si apre subito dal browser, si installa sulla Home e resta gratuita, GDPR compliant e multilingua (IT, EN, ES, FR, DE).",
     architecture:
-      "Next.js e TypeScript, UI Tailwind, dati su Supabase (Auth, Postgres, RLS, Realtime) con dump nazionale di aree cani e canili/gattili/rifugi in cache locale a 0 ms, mappa Leaflet su OpenStreetMap, Web Push per gli allarmi entro 5 km, accesso Apple / Google / Email, installabile come PWA.",
+      "Next.js e TypeScript, UI Tailwind, dati su Supabase (Auth, Postgres, RLS, Realtime) con dump nazionale di aree cani, canili/gattili/rifugi e ambulatori veterinari/cliniche Pronto Soccorso H24 in cache locale a 0 ms, mappa Leaflet su OpenStreetMap, Web Push per gli allarmi entro 5 km, accesso Apple / Google / Email, installabile come PWA.",
     architectureFlow: [
       "Browser / PWA",
       "Next.js",
@@ -613,10 +613,11 @@ export const caseStudies: CaseStudyContent[] = [
     ],
     features: [
       "Passaporto sanitario digitale multi-specie, offline-ready",
+      "Diario Salute & Peso con esportazione Scheda PDF Veterinario",
       "Targhetta QR salvavita da collare (2,8 cm) ad alta risoluzione",
       "Posizione GPS immediata su WhatsApp alla scansione",
       "Promemoria vaccini esportabili su calendario (.ics)",
-      "Oltre 2.500 aree cani e più di 700 canili/rifugi a 0 ms",
+      "Oltre 2.500 aree cani, 700+ rifugi e 2.200+ veterinari H24 a 0 ms",
       "Pericoli, check-in al parco e SOS entro 5 km con Web Push",
       "Club con filtro città/comune e accesso Apple, Google ed Email",
       "PWA installabile · GDPR · IT EN ES FR DE",
@@ -625,13 +626,13 @@ export const caseStudies: CaseStudyContent[] = [
       {
         title: "Passaporto Sanitario Digitale & Targhetta QR Salvavita",
         description:
-          "Scheda pubblica offline-ready, posizione GPS immediata su WhatsApp alla scansione, medaglietta rotonda da collare (2,8 cm) scaricabile ad alta risoluzione e promemoria vaccini esportabili su calendario (.ics).",
+          "Scheda pubblica offline-ready, Diario Salute & Peso con esportazione Scheda PDF Veterinario, posizione GPS immediata su WhatsApp alla scansione, medaglietta rotonda da collare (2,8 cm) scaricabile ad alta risoluzione e promemoria vaccini esportabili su calendario (.ics).",
         items: [],
       },
       {
         title: "Mappa Nazionale & Sicurezza sul Territorio",
         description:
-          "Oltre 2.500 aree cani e più di 700 canili, gattili e rifugi italiani caricati istantaneamente a 0 ms (Supabase + caching locale), più parchi esplorabili città per città. Segnalazioni di pericoli in zona, check-in al parco e allarmi SOS entro 5 km con notifiche Web Push.",
+          "Oltre 2.500 aree cani, più di 700 canili, gattili e rifugi e oltre 2.200 ambulatori veterinari e cliniche Pronto Soccorso H24 italiani caricati istantaneamente a 0 ms (Supabase + caching locale), più parchi esplorabili città per città. Segnalazioni di pericoli in zona, check-in al parco e allarmi SOS entro 5 km con notifiche Web Push.",
         items: [],
       },
       {
@@ -659,12 +660,12 @@ export const caseStudies: CaseStudyContent[] = [
       {
         title: "Mappa nazionale",
         description:
-          "Aree cani, canili/rifugi, parchi, pericoli, check-in e SOS — Leaflet su OpenStreetMap.",
+          "Aree cani, canili/rifugi, veterinari e PS H24, parchi, pericoli, check-in e SOS — Leaflet su OpenStreetMap.",
         layout: "hero",
         images: [
           {
             src: "/images/apps/petloversclub/screenshot-2.png",
-            alt: "Pet Lovers Club — Mappa nazionale: aree cani, canili/rifugi e SOS",
+            alt: "Pet Lovers Club — Mappa nazionale: aree cani, rifugi, veterinari H24 e SOS",
             caption: "Mappa",
             device: "iphone",
           },
@@ -673,12 +674,12 @@ export const caseStudies: CaseStudyContent[] = [
       {
         title: "Passaporto digitale",
         description:
-          "Un unico passaporto multi-specie, sempre con te.",
+          "Passaporto multi-specie con Diario Salute & Peso e Scheda PDF Veterinario.",
         layout: "hero",
         images: [
           {
             src: "/images/apps/petloversclub/screenshot-3.png",
-            alt: "Pet Lovers Club — Passaporto digitale su iPhone",
+            alt: "Pet Lovers Club — Passaporto digitale con Diario Salute e PDF Veterinario",
             caption: "Animali",
             device: "iphone",
           },
@@ -694,7 +695,7 @@ export const caseStudies: CaseStudyContent[] = [
       {
         title: "Dump nazionale + cache locale a 0 ms",
         reason:
-          "Aree cani e canili/gattili/rifugi italiani devono apparire subito, anche prima della rete, con Supabase e cache sul dispositivo.",
+          "Aree cani, canili/gattili/rifugi e ambulatori veterinari/PS H24 italiani devono apparire subito, anche prima della rete, con Supabase e cache sul dispositivo.",
       },
       {
         title: "Supabase con RLS",
@@ -702,9 +703,9 @@ export const caseStudies: CaseStudyContent[] = [
           "Auth, Postgres e Realtime con regole chiare per account, Club e dati di sicurezza.",
       },
       {
-        title: "Targhetta 2,8 cm e .ics",
+        title: "Targhetta 2,8 cm, .ics e Scheda PDF Veterinario",
         reason:
-          "La medaglietta deve essere stampabile e i vaccini devono finire nel calendario del telefono.",
+          "La medaglietta deve essere stampabile, i vaccini finire nel calendario e la storia clinica esportabile per il veterinario.",
       },
       {
         title: "Gratis, GDPR e multilingua",
@@ -724,15 +725,15 @@ export const caseStudies: CaseStudyContent[] = [
     ],
     capabilities: ["PWA", "Realtime", "Web Push", "Offline", "Privacy", "i18n"],
     challenges: [
-      "Rendere il passaporto utile offline e la targhetta stampabile a 2,8 cm",
-      "Servire una mappa nazionale di aree cani e rifugi senza latenza percepita",
+      "Rendere il passaporto utile offline, con Diario Salute e Scheda PDF Veterinario",
+      "Servire una mappa nazionale di aree cani, rifugi e veterinari H24 senza latenza percepita",
       "Limitare SOS e Club al raggio e alla città che contano, senza spam nazionale",
       "Tenere Apple, Google ed Email coerenti con GDPR e multilanguage",
     ],
     results: [
       "Prodotto live nazionale su petloversclub.it, senza download obbligatorio",
-      "Passaporto multi-specie, QR da collare 2,8 cm, WhatsApp GPS e promemoria .ics",
-      "Oltre 2.500 aree cani e più di 700 canili/rifugi italiani in cache locale a 0 ms, con pericoli e SOS entro 5 km",
+      "Passaporto multi-specie, Diario Salute & Peso, Scheda PDF Veterinario, QR 2,8 cm e .ics",
+      "Oltre 2.500 aree cani, più di 700 canili/rifugi e oltre 2.200 veterinari/PS H24 in cache locale a 0 ms, con pericoli e SOS entro 5 km",
       "Club con filtro città/comune, PWA, GDPR e cinque lingue",
     ],
     trustSignals: [
@@ -745,7 +746,7 @@ export const caseStudies: CaseStudyContent[] = [
       "QR 2,8 cm",
     ],
     seoDescription:
-      "Pet Lovers Club — case study: PWA nazionale Made in Italy, gratuita e senza pubblicità. Passaporto sanitario digitale, targhetta QR 2,8 cm, oltre 2.500 aree cani e più di 700 canili/rifugi, SOS entro 5 km e Club su petloversclub.it.",
+      "Pet Lovers Club — case study: PWA nazionale Made in Italy, gratuita e senza pubblicità. Passaporto con Diario Salute & Peso e Scheda PDF Veterinario, QR 2,8 cm, oltre 2.500 aree cani, più di 700 canili/rifugi e oltre 2.200 ambulatori veterinari e cliniche Pronto Soccorso H24 a 0 ms, SOS entro 5 km e Club su petloversclub.it.",
   },
   {
     slug: "gynometrics",
