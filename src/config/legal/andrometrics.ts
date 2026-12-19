@@ -508,8 +508,8 @@ export const andrometricsDocuments: readonly LegalDocument[] = [
     metaTitle: "Terms of Use — AndroMetrics",
     metaDescription:
       "Termini e condizioni d'uso dell'app AndroMetrics — monitoraggio benessere e fertilità maschile.",
-    updatedISO: "2026-08-19",
-    updatedDisplay: "19 agosto 2026 · v1.5.0",
+    updatedISO: "2026-12-19",
+    updatedDisplay: "19 dicembre 2026 · v1.6.0",
     sections: [
       {
         id: "accettazione",
@@ -587,21 +587,24 @@ export const andrometricsDocuments: readonly LegalDocument[] = [
           {
             type: "paragraph",
             parts: [
-              "Rinnovo e cancellazione sono gestiti nelle impostazioni dell'Apple ID.",
+              "Rinnovo e cancellazione degli abbonamenti sono gestiti nelle impostazioni dell'Apple ID. L'accesso a vita non si rinnova.",
             ],
           },
           {
             type: "bullets",
             items: [
-              ["All'installazione hai 7 giorni di accesso Premium gratuito, senza pagamento anticipato."],
+              ["AndroMetrics offre un piano gratuito base senza scadenza. Le funzioni Premium si sbloccano con un acquisto tramite Apple App Store."],
+              ["Eventuali periodi di prova gratuita sono gestiti tramite l'offerta introduttiva di Apple App Store sull'abbonamento selezionato, se l'account è idoneo. La prova non parte automaticamente all'installazione."],
               [
-                "Al termine del periodo gratuito, le funzioni Premium richiedono un abbonamento mensile (",
+                "Le funzioni Premium richiedono un abbonamento mensile (",
                 { strong: "com.andrometrics.premium.monthly" },
-                ") o annuale (",
+                "), annuale (",
                 { strong: "com.andrometrics.premium.annual" },
-                ") tramite App Store.",
+                ") oppure l'accesso a vita / Lifetime (",
+                { strong: "com.andrometrics.premium.lifetime" },
+                "), un acquisto una tantum non consumabile.",
               ],
-              ["Il periodo gratuito inizia al primo avvio e non richiede carta di credito; l'abbonamento parte solo dopo conferma acquisto Apple."],
+              ["Abbonamenti mensile e annuale e acquisto Lifetime si confermano solo dopo l'approvazione di Apple. Rinnovo e cancellazione degli abbonamenti si gestiscono nelle impostazioni dell'Apple ID."],
             ],
           },
         ],
@@ -781,9 +784,9 @@ export const andrometricsDocuments: readonly LegalDocument[] = [
           },
           {
             type: "faq",
-            title: "Abbonamenti e trial gratuito",
+            title: "Abbonamenti e prova gratuita",
             parts: [
-              "7 giorni di Premium gratis al primo avvio, senza carta. Dal giorno 8 serve un abbonamento App Store mensile (com.andrometrics.premium.monthly) o annuale (com.andrometrics.premium.annual). Rinnovi e disdetta nelle impostazioni Apple ID.",
+              "Il piano base resta gratuito senza scadenza. Eventuali prove gratuite sono gestite dall'offerta introduttiva di Apple App Store sull'abbonamento selezionato, se l'account è idoneo. Premium si sblocca con abbonamento mensile (com.andrometrics.premium.monthly), annuale (com.andrometrics.premium.annual) o accesso a vita / Lifetime (com.andrometrics.premium.lifetime). Rinnovi e disdetta degli abbonamenti nelle impostazioni Apple ID.",
             ],
           },
           {
@@ -1060,7 +1063,7 @@ export const andrometricsDocuments: readonly LegalDocument[] = [
           {
             type: "paragraph",
             parts: [
-              "Gli abbonamenti (com.andrometrics.premium.monthly / com.andrometrics.premium.annual) sono gestiti da Apple. Fernando Piras non riceve dati di pagamento. Per disdire o modificare il rinnovo:",
+              "Gli abbonamenti (com.andrometrics.premium.monthly / com.andrometrics.premium.annual) e l'accesso a vita (com.andrometrics.premium.lifetime) sono gestiti da Apple. Fernando Piras non riceve dati di pagamento. Per disdire o modificare il rinnovo di un abbonamento:",
             ],
           },
           {
