@@ -194,6 +194,15 @@ export function AppCard({ app, socialProofLabel = null }: AppCardProps) {
                 {getWebsiteLinkLabel(app.businessUrl)}
               </ButtonLink>
             ) : null}
+            {app.toolHref ? (
+              <ButtonLink
+                href={app.toolHref}
+                variant="ghost"
+                className="w-full sm:w-auto"
+              >
+                {app.toolLinkLabel ?? "Strumento gratis"}
+              </ButtonLink>
+            ) : null}
           </div>
         </div>
 

@@ -9,6 +9,11 @@ import {
 import type { LegalApp, LegalDocument } from "@/config/legal/types";
 import type { ServizioPage } from "@/config/servizi";
 import { serviziHub, servizioPages } from "@/config/servizi";
+import {
+  PREVENTIVO_GENERATOR_PATH,
+  preventivoGeneratorFaq,
+  preventivoGeneratorSeo,
+} from "@/config/preventivo-generator";
 import type { AppProject } from "@/config/site";
 import { siteConfig } from "@/config/site";
 import { getSiteUrl } from "@/lib/site-url";
@@ -909,6 +914,93 @@ export function buildLegalDocumentJsonLd(app: LegalApp, document: LegalDocument)
             item: pageUrl,
           },
         ],
+      },
+    ],
+  };
+}
+
+export function buildPreventivoGeneratorJsonLd() {
+  const siteUrl = getSiteUrl();
+  const pageUrl = `${siteUrl}${PREVENTIVO_GENERATOR_PATH}`;
+  const app = siteConfig.apps.find((item) => item.id === "preventivorapido");
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${pageUrl}/#breadcrumb`,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: siteUrl },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "PreventivoRapido PRO",
+            item: `${siteUrl}/apps/preventivorapido`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: "Generatore preventivo PDF",
+            item: pageUrl,
+          },
+        ],
+      },
+      {
+        "@type": "WebPage",
+        "@id": `${pageUrl}/#webpage`,
+        url: pageUrl,
+        name: preventivoGeneratorSeo.title,
+        description: preventivoGeneratorSeo.description,
+        inLanguage: "it-IT",
+        isPartOf: { "@id": `${siteUrl}/#website` },
+        breadcrumb: { "@id": `${pageUrl}/#breadcrumb` },
+      },
+      {
+        "@type": ["WebApplication", "SoftwareApplication"],
+        "@id": `${pageUrl}/#webapp`,
+        name: "Generatore Preventivo PDF Gratis",
+        url: pageUrl,
+        description: preventivoGeneratorSeo.description,
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        browserRequirements: "Requires JavaScript. Requires HTML5.",
+        inLanguage: "it-IT",
+        isAccessibleForFree: true,
+        offers: {
+          "@type": "Offer",
+          price: "0",
+          priceCurrency: "EUR",
+          url: pageUrl,
+        },
+        author: { "@id": `${siteUrl}/#person` },
+        publisher: { "@id": `${siteUrl}/#person` },
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": `${siteUrl}/apps/preventivorapido/#app`,
+        name: app?.name ?? "PreventivoRapido PRO",
+        operatingSystem: "iOS",
+        applicationCategory: "BusinessApplication",
+        url: app?.appStoreUrl ?? `${siteUrl}/apps/preventivorapido`,
+        offers: {
+          "@type": "Offer",
+          price: "0",
+          priceCurrency: "EUR",
+          url: app?.appStoreUrl ?? `${siteUrl}/apps/preventivorapido`,
+        },
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${pageUrl}/#faq`,
+        mainEntity: preventivoGeneratorFaq.map((item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        })),
       },
     ],
   };

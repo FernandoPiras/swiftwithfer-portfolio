@@ -53,6 +53,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
+    {
+      url: `${siteUrl}/strumenti/generatore-preventivo-pdf`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.85,
+    },
     ...getAllLegalSitemapEntries().map((entry) => ({
       url: `${siteUrl}${entry.path}`,
       lastModified: entry.lastModified ? new Date(entry.lastModified) : now,

@@ -46,6 +46,9 @@ export interface AppProject {
   websiteUrl?: string;
   /** Secondary product surface URL, if any */
   businessUrl?: string;
+  /** Optional free web tool linked from product cards and case studies */
+  toolHref?: string;
+  toolLinkLabel?: string;
   status: ProjectStatus;
   /** Overrides the default status pill (Pubblicata / TestFlight / In sviluppo). */
   statusLabel?: string;
@@ -303,16 +306,17 @@ export const siteConfig = {
     {
       id: "preventivorapido",
       name: "PreventivoRapido PRO",
-      tagline: "Dal cliente al preventivo firmato, in pochi minuti",
+      tagline: "Preventivi PDF, WhatsApp e firma cliente in pochi minuti",
       description:
-        "Strumento professionale per artigiani e freelance: preventivi PDF rapidi, firma cliente e rubrica. Semplicità sul campo, affidabilità da studio.",
+        "App iOS per artigiani e freelance: preventivi PDF, invio rapido su WhatsApp, Regime Forfettario e ritenuta d'acconto, listino voci e firma cliente. 2 preventivi completi gratuiti, poi Pro.",
       outcomes: [
-        "Preventivi PDF in pochi minuti",
-        "Firma cliente nel documento",
-        "Più produttività, meno lavoro d'ufficio",
+        "Invio rapido su WhatsApp",
+        "Regime Forfettario e ritenuta d'acconto",
+        "Listino voci salvato",
+        "2 preventivi completi gratuiti",
       ],
       architecture:
-        "App SwiftUI con generazione PDF, firma cliente, Sign in with Apple e sync cloud opzionale. Piano Pro via StoreKit 2 per chi chiude lavori ogni giorno.",
+        "App SwiftUI local-first: PDF, WhatsApp, listino, calcoli forfettario/ritenuta/bollo, firma cliente, Sign in with Apple e sync cloud opzionale. 2 preventivi completi gratis; Pro via StoreKit 2.",
       icon: "/images/apps/preventivorapido/icon.png",
       screenshots: [
         "/images/apps/preventivorapido/screenshot-1.webp",
@@ -329,6 +333,8 @@ export const siteConfig = {
       appStoreUrl:
         "https://apps.apple.com/it/app/preventivorapido-pro/id6768065146",
       websiteUrl: "/legal/preventivo-rapido",
+      toolHref: "/strumenti/generatore-preventivo-pdf",
+      toolLinkLabel: "Generatore PDF gratis",
       status: "published",
       featured: true,
       demoVideo: {

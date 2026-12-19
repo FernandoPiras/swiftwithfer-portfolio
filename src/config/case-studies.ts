@@ -183,11 +183,11 @@ export const caseStudies: CaseStudyContent[] = [
     slug: "preventivorapido",
     appId: "preventivorapido",
     positioning:
-      "Uno strumento professionale che riduce il tempo tra richiesta del cliente e preventivo firmato — senza sacrificare qualità del documento.",
+      "Uno strumento professionale che riduce il tempo tra richiesta del cliente e preventivo firmato — con WhatsApp, calcoli fiscali e listino, senza sacrificare la qualità del documento.",
     problem:
-      "Artigiani e professionisti perdono ore in preventivi manuali: layout non uniformi, firme mancanti, rubriche disordinate e nessun backup affidabile. Ogni ritardo è un lavoro che rischia di sfumare.",
+      "Artigiani e professionisti perdono ore in preventivi manuali: layout non uniformi, firme mancanti, rubriche disordinate, calcoli di forfettario e ritenuta rifatti a mano e nessun backup affidabile. Ogni ritardo è un lavoro che rischia di sfumare.",
     solution:
-      "PreventivoRapido PRO digitalizza il flusso commerciale: preventivi PDF curati in pochi minuti, firma cliente integrata, rubrica sincronizzata e cloud backup. Rapidità e semplicità sul campo; affidabilità da studio professionale.",
+      "PreventivoRapido PRO digitalizza il flusso commerciale: preventivi PDF curati in pochi minuti, invio rapido su WhatsApp, Regime Forfettario e ritenuta d'acconto, listino voci, firma cliente e 2 preventivi completi gratuiti. Rapidità sul campo; affidabilità da studio.",
     architecture:
       "Dal cantiere al documento firmato — un flusso corto, affidabile e sincronizzato sul cloud.",
     architectureFlow: [
@@ -200,13 +200,15 @@ export const caseStudies: CaseStudyContent[] = [
     ],
     features: [
       "Preventivi PDF professionali in pochi minuti",
-      "Flusso semplice: crea, invia, fai firmare",
+      "Invio rapido su WhatsApp",
+      "Regime Forfettario, marca da bollo e ritenuta d'acconto",
+      "Listino voci salvato sul dispositivo",
       "Firma cliente integrata nel documento",
+      "2 preventivi completi gratuiti",
       "Rubrica clienti con storico",
-      "Gestione fatture",
-      "Backup e sync cloud tra dispositivi",
-      "Accesso con Apple ID",
-      "Piano Pro per chi lavora ogni giorno",
+      "Gestione fatture e collegamento e-fattura",
+      "Backup e sync cloud opzionale",
+      "Piano Pro o Accesso a Vita per chi lavora ogni giorno",
     ],
     decisions: [
       {
@@ -247,17 +249,18 @@ export const caseStudies: CaseStudyContent[] = [
     results: [
       "App live su App Store",
       "Tempo di preventivazione drasticamente ridotto",
-      "Documenti firmati che trasmettono professionalità",
-      "Produttività misurabile per artigiani e freelance",
+      "Invio WhatsApp e documenti firmati dal cliente",
+      "2 preventivi completi gratuiti per iniziare",
     ],
     trustSignals: [
       "App Store",
-      "PDF professionali",
+      "WhatsApp",
+      "Forfettario",
+      "Listino voci",
       "Firma cliente",
-      "Sync cloud",
     ],
     seoDescription:
-      "Case study PreventivoRapido PRO: app iOS per preventivi PDF rapidi, firma cliente e produttività professionale.",
+      "Case study PreventivoRapido PRO v1.2: app iOS per preventivi PDF, invio WhatsApp, Regime Forfettario, ritenuta d'acconto, listino voci e 2 preventivi completi gratuiti.",
   },
   {
     slug: "cielostorie",

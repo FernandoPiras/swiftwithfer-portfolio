@@ -443,6 +443,15 @@ export function CaseStudyView({
                     {getWebsiteLinkLabel(app.businessUrl)}
                   </ButtonLink>
                 ) : null}
+                {app.toolHref ? (
+                  <ButtonLink
+                    href={app.toolHref}
+                    variant="secondary"
+                    className="w-full sm:w-auto"
+                  >
+                    {app.toolLinkLabel ?? "Strumento gratis"}
+                  </ButtonLink>
+                ) : null}
               </div>
             </div>
 
