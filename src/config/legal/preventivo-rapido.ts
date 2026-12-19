@@ -26,9 +26,9 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
     metaTitle: "Privacy Policy — PreventivoRapido",
     metaDescription:
       "Come PreventivoRapido tratta i dati: storage locale, account sul dispositivo, integrazioni opzionali e ruoli GDPR.",
-    updatedISO: "2026-08-18",
-    updatedDisplay: "18 agosto 2026 (sostituisce la versione del 10 maggio 2026)",
-    lead: "PreventivoRapido è un'app iOS per preventivi, clienti e documenti. I dati operativi restano sul dispositivo, salvo azioni che avvii tu: email, condivisione, backup, sync verso un server che configuri, o invio a un provider di fatturazione elettronica.",
+    updatedISO: "2026-12-19",
+    updatedDisplay: "19 dicembre 2026 (sostituisce la versione del 18 agosto 2026)",
+    lead: "PreventivoRapido è un'app iOS per preventivi, clienti e documenti. Funziona in modalità local-first, senza registrazione obbligatoria. I dati operativi restano sul dispositivo, salvo azioni che avvii tu: email, WhatsApp, condivisione, backup, Cloud Sync verso un server che configuri, o invio a un provider di fatturazione elettronica.",
     sections: [
       {
         id: "ambito",
@@ -98,7 +98,7 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
           {
             type: "paragraph",
             parts: [
-              "Puoi creare un account locale con nome, email e password, oppure accedere con Accedi con Apple. L'account vive sul dispositivo: non c'è registrazione su un server di Fernando.",
+              "L'app può essere usata in modalità local-first senza registrazione obbligatoria. Puoi comunque creare un account locale con nome, email e password, oppure accedere con Accedi con Apple. L'account vive sul dispositivo: non c'è registrazione su un server di Fernando, salvo che tu attivi volontariamente il Cloud Sync o un gateway di e-fattura.",
             ],
           },
           {
@@ -114,10 +114,13 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
                 "Profilo attività (Impostazioni): ragione sociale o nome, indirizzo, P.IVA, codice fiscale, telefono, email, IBAN, testi predefiniti di preventivo e email.",
               ],
               [
+                "Impostazioni fiscali del profilo: regime (ordinario o forfettario), IVA predefinita, imposta di bollo, ritenuta d'acconto e relative opzioni usate nei documenti.",
+              ],
+              [
                 "Preferenze: validità preventivo, IVA predefinita, promemoria, stato di onboarding, accettazione di Privacy e Termini, eventuale blocco app.",
               ],
               [
-                "Stato abbonamento Pro: verificato in locale tramite StoreKit. I pagamenti sono gestiti da Apple; l'app non conserva numeri di carta.",
+                "Stato abbonamento Pro o acquisto Accesso a Vita (Lifetime): verificato in locale tramite StoreKit. I pagamenti sono gestiti da Apple; l'app non conserva numeri di carta.",
               ],
               [
                 "Registro attività locale (audit): azioni tecniche come login, export backup, acquisto o eliminazione, con data. Resta sul dispositivo.",
@@ -140,10 +143,13 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
             type: "bullets",
             items: [
               [
-                "Cliente: nome o ragione sociale, email, indirizzo, P.IVA, codice fiscale, flag azienda/persona fisica. Non esiste un campo telefono o logo del cliente.",
+                "Cliente: nome o ragione sociale, email, indirizzo, P.IVA, codice fiscale, flag azienda/persona fisica e, se lo inserisci, numero di telefono. Il telefono resta sul dispositivo ed è usato solo per avviare la condivisione tramite WhatsApp su tua azione esplicita. Non esiste un campo logo del cliente.",
               ],
               [
                 "Preventivo: titolo, descrizione, voci (descrizione, quantità, prezzo, IVA), sconto, note, validità, stato, stato pagamento, email mittente, dati professionali inseriti nel documento.",
+              ],
+              [
+                "Listino voci/prezzi: descrizioni, importi e dati delle voci che salvi per riutilizzarli nei documenti.",
               ],
               [
                 "Firma: nome di chi firma, esito accettazione/rifiuto, data e, se confermata, un'immagine della firma disegnata nell'app. Non si usa la fotocamera né la libreria foto.",
@@ -172,7 +178,7 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
             type: "bullets",
             items: [
               [
-                "Storage locale dell'app (UserDefaults): account, clienti, preventivi, fatture, preferenze, sessione, audit, cache dello stato abbonamento.",
+                "Storage locale dell'app (UserDefaults): account, clienti (incluso l'eventuale telefono), preventivi, fatture, listino, impostazioni fiscali, preferenze, sessione, audit, cache dello stato abbonamento o acquisto Lifetime.",
               ],
               [
                 "Keychain: credenziali dei provider di e-fattura e, se la configuri, la password del sync cloud. Non usiamo Keychain per i dati dei clienti.",
@@ -214,6 +220,9 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
                 "Invio email con l'app Mail del dispositivo: mittente, destinatario e allegato restano nel tuo account di posta. Fernando non spedisce email al posto tuo.",
               ],
               [
+                "Condivisione WhatsApp: parte solo se la avvii tu. L'app usa l'eventuale telefono del cliente già salvato in locale per aprire la chat; il messaggio e l'eventuale PDF passano a WhatsApp secondo le regole di quel servizio. Fernando non invia messaggi al posto tuo.",
+              ],
+              [
                 "Export/import backup JSON: il file è sotto il tuo controllo.",
               ],
             ],
@@ -226,7 +235,7 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
             type: "bullets",
             items: [
               [
-                "App Store / StoreKit: acquisto, rinnovo, ripristino e gestione dell'abbonamento Pro. Apple tratta i dati di pagamento secondo la propria informativa.",
+                "App Store / StoreKit: acquisto, rinnovo, ripristino e gestione dell'abbonamento Pro (mensile o annuale) oppure dell'acquisto una tantum Accesso a Vita (Lifetime). Apple tratta i dati di pagamento secondo la propria informativa.",
               ],
               [
                 "Accedi con Apple: Apple tratta l'identità secondo la propria informativa. L'app conserva in locale l'identificativo necessario per riconoscerti al successivo accesso.",
@@ -243,7 +252,7 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
           {
             type: "paragraph",
             parts: [
-              "È disattivata di default. Se la attivi, indichi tu l'URL di un server (il progetto include un backend web opzionale da installare in autonomia). L'app invia preventivo, anagrafica cliente, voci, note e dati professionali a quell'indirizzo, con email e password che salvi in Keychain. Fernando non ospita e non riceve quella copia.",
+              "È disattivata di default. L'app resta local-first e senza registrazione obbligatoria finché non attivi volontariamente il Cloud Sync. Se la attivi, indichi tu l'URL di un server (il progetto include un backend web opzionale da installare in autonomia). L'app invia preventivo, anagrafica cliente (incluso l'eventuale telefono), voci, note e dati professionali a quell'indirizzo, con email e password che salvi in Keychain. Fernando non ospita e non riceve quella copia.",
             ],
           },
           {
@@ -253,7 +262,7 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
           {
             type: "paragraph",
             parts: [
-              "Se scegli un provider e configuri credenziali e endpoint, l'app può inviare i dati di fattura e cliente a quel servizio, su tua azione. Per Fatture in Cloud l'endpoint è l'API ufficiale del provider; per gli altri usi l'URL che inserisci tu. Alcune integrazioni sono sperimentali: l'esito va sempre verificato sul portale del provider. La generazione del PDF non è un invio allo SDI.",
+              "Se scegli un provider e configuri credenziali e endpoint, l'app può inviare i dati di fattura e cliente a quel servizio, su tua azione. Fino ad allora i dati restano sul dispositivo. Per Fatture in Cloud l'endpoint è l'API ufficiale del provider; per gli altri usi l'URL che inserisci tu. Alcune integrazioni sono sperimentali: l'esito va sempre verificato sul portale del provider. La generazione del PDF non è un invio allo SDI.",
             ],
           },
           {
@@ -337,7 +346,7 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
                 "I dati restano sul dispositivo finché non li elimini, non disinstalli l'app o non usi «Elimina definitivamente» sull'account in Impostazioni.",
               ],
               [
-                "L'eliminazione account rimuove utente, clienti, preventivi, fatture, firme, preferenze, audit locale e credenziali Keychain associate (API key e-fattura e password cloud). L'identificativo Accedi con Apple salvato in locale viene rimosso con l'account: questo non revoca la relazione presso Apple, che va disassociata da Impostazioni iOS se lo desideri. I backup JSON e i PDF già esportati restano dove li hai salvati. L'abbonamento App Store si gestisce dall'Apple ID, non si cancella disinstallando l'app o eliminando l'account locale.",
+                "L'eliminazione account rimuove utente, clienti (incluso l'eventuale telefono), preventivi, fatture, listino, impostazioni fiscali, firme, preferenze, audit locale e credenziali Keychain associate (API key e-fattura e password cloud). L'identificativo Accedi con Apple salvato in locale viene rimosso con l'account: questo non revoca la relazione presso Apple, che va disassociata da Impostazioni iOS se lo desideri. I backup JSON e i PDF già esportati restano dove li hai salvati. L'abbonamento App Store si gestisce dall'Apple ID, non si cancella disinstallando l'app o eliminando l'account locale. L'acquisto Lifetime resta associato all'Apple ID e si ripristina con Ripristina acquisti.",
               ],
               [
                 "Puoi esportare un backup JSON o un export dei dati dell'account corrente (senza password) dalle Impostazioni.",
@@ -432,7 +441,7 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
           {
             type: "paragraph",
             parts: [
-              "PreventivoRapido non adotta decisioni automatizzate con effetti giuridici o analoghi sulla persona, ai sensi dell'art. 22 GDPR. I calcoli di totale, IVA e sconto sono operazioni sul documento che inserisci tu.",
+              "PreventivoRapido non adotta decisioni automatizzate con effetti giuridici o analoghi sulla persona, ai sensi dell'art. 22 GDPR. I calcoli di totale, IVA, sconto, Regime Forfettario, imposta di bollo e ritenuta d'acconto sono operazioni di supporto sul documento che inserisci tu e restano da verificare prima dell'uso verso i clienti o lo SDI.",
             ],
           },
         ],
@@ -449,7 +458,7 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
                 href: "/legal/preventivo-rapido/privacy",
                 label: "fernandopiras.com/legal/preventivo-rapido/privacy",
               },
-              ". Questa revisione del 18 agosto 2026 sostituisce il testo del 10 maggio 2026.",
+              ". Questa revisione del 19 dicembre 2026 sostituisce il testo del 18 agosto 2026.",
             ],
           },
         ],
@@ -479,9 +488,9 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
     hubLabel: "Termini di Utilizzo",
     metaTitle: "Terms of Use — PreventivoRapido",
     metaDescription:
-      "Termini di PreventivoRapido: uso professionale, documenti, abbonamento Pro e limiti di responsabilità.",
-    updatedISO: "2026-08-18",
-    updatedDisplay: "18 agosto 2026 (sostituisce la versione del 10 maggio 2026)",
+      "Termini di PreventivoRapido: uso professionale, documenti, modello freemium, abbonamento Pro, Accesso a Vita e limiti di responsabilità.",
+    updatedISO: "2026-12-19",
+    updatedDisplay: "19 dicembre 2026 (sostituisce la versione del 18 agosto 2026)",
     lead: "Usando PreventivoRapido accetti questi Termini. Regolano il rapporto tra te e Fernando Piras, sviluppatore dell'app, non il rapporto tra te e i tuoi clienti.",
     sections: [
       {
@@ -527,7 +536,7 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
           {
             type: "paragraph",
             parts: [
-              "L'account è locale sul dispositivo (email e password, oppure Accedi con Apple). Non esiste un account PreventivoRapido su un server di Fernando. Proteggi il dispositivo; con il blocco app attivo, Face ID o il codice di sistema proteggono l'apertura dell'app, non sostituiscono un backup.",
+              "Puoi usare l'app in modalità local-first senza registrazione obbligatoria. L'eventuale account è locale sul dispositivo (email e password, oppure Accedi con Apple). Non esiste un account PreventivoRapido su un server di Fernando, salvo attivazione volontaria del Cloud Sync o dei gateway di e-fattura. Proteggi il dispositivo; con il blocco app attivo, Face ID o il codice di sistema proteggono l'apertura dell'app, non sostituiscono un backup.",
             ],
           },
         ],
@@ -541,6 +550,9 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
             items: [
               [
                 "I totali, l'IVA e gli sconti dipendono dai valori che inserisci. Controlla sempre il documento prima di inviarlo.",
+              ],
+              [
+                "I calcoli automatici di IVA, Regime Forfettario, imposta di bollo virtuale (2,00 €), ritenuta d'acconto e le relative diciture di legge riportate nei PDF hanno scopo esclusivamente informativo e di supporto operativo. Resta a tuo esclusivo carico, anche con il tuo consulente fiscale, verificarne la correttezza e l'applicabilità prima dell'emissione verso i clienti o dell'invio al Sistema di Interscambio (SDI).",
               ],
               [
                 "Il PDF generato dall'app non equivale all'invio di una fattura elettronica allo SDI.",
@@ -569,16 +581,24 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
       },
       {
         id: "pro",
-        heading: "6. Abbonamento Pro",
+        heading: "6. Modello freemium, abbonamento Pro e Accesso a Vita",
         blocks: [
           {
             type: "paragraph",
             parts: [
-              "L'uso continuativo delle funzioni a pagamento può richiedere l'abbonamento Pro mensile o annuale tramite App Store (",
+              "PreventivoRapido offre un utilizzo gratuito fino a 2 preventivi completi, senza registrazione obbligatoria. Oltre tale limite, e per le funzioni Pro, serve uno sblocco a pagamento.",
+            ],
+          },
+          {
+            type: "paragraph",
+            parts: [
+              "La versione PRO può essere sbloccata tramite abbonamento mensile o annuale con rinnovo automatico (",
               { strong: "it.preventivorapido.pro.monthly" },
               " / ",
               { strong: "it.preventivorapido.pro.yearly" },
-              "). Prezzo, rinnovo, prova e disdetta sono quelli mostrati da Apple al momento dell'acquisto e nelle impostazioni dell'Apple ID. I rimborsi seguono le regole Apple. L'app non conserva dati di carta di credito.",
+              ") oppure tramite acquisto una tantum non consumabile Accesso a Vita / Lifetime (",
+              { strong: "it.preventivorapido.pro.lifetime" },
+              "), gestiti tramite Apple App Store. Prezzo, rinnovo, prova e disdetta sono quelli mostrati da Apple al momento dell'acquisto e nelle impostazioni dell'Apple ID. L'acquisto Lifetime non si rinnova. I rimborsi seguono le regole Apple. L'app non conserva dati di carta di credito.",
             ],
           },
         ],
@@ -614,7 +634,7 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
           {
             type: "paragraph",
             parts: [
-              "L'app è fornita «così com'è». Non garantiamo che i documenti siano fiscalmente corretti, che un provider accetti l'invio o che un backup sia integro se il file viene alterato o perso. Non sostituisce consulenza fiscale, legale o contabile.",
+              "L'app è fornita «così com'è». I calcoli automatici di IVA, Regime Forfettario, imposta di bollo virtuale (2,00 €), ritenuta d'acconto e le relative diciture di legge nei PDF sono un supporto operativo e non una consulenza fiscale. Non garantiamo che i documenti siano fiscalmente corretti, che un provider accetti l'invio o che un backup sia integro se il file viene alterato o perso. Non sostituisce consulenza fiscale, legale o contabile, né la tua verifica prima dell'emissione al cliente o dell'invio allo SDI.",
             ],
           },
         ],
@@ -638,7 +658,7 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
           {
             type: "paragraph",
             parts: [
-              "Puoi smettere di usare l'app in qualsiasi momento, disinstallarla o eliminare l'account locale dalle Impostazioni. Possiamo interrompere o modificare il prodotto per motivi tecnici, di sicurezza o di store. La disinstallazione non cancella l'abbonamento App Store: va disdetto dall'Apple ID.",
+              "Puoi smettere di usare l'app in qualsiasi momento, disinstallarla o eliminare l'account locale dalle Impostazioni. Possiamo interrompere o modificare il prodotto per motivi tecnici, di sicurezza o di store. La disinstallazione non cancella l'abbonamento App Store: va disdetto dall'Apple ID. L'acquisto Lifetime non si rinnova e resta collegato all'Apple ID.",
             ],
           },
         ],
@@ -697,7 +717,7 @@ export const preventivoRapidoDocuments: readonly LegalDocument[] = [
                 href: "/legal/preventivo-rapido/terms",
                 label: "fernandopiras.com/legal/preventivo-rapido/terms",
               },
-              ". Questa revisione del 18 agosto 2026 sostituisce il testo del 10 maggio 2026. L'uso continuato dell'app dopo la pubblicazione indica accettazione dei Termini aggiornati.",
+              ". Questa revisione del 19 dicembre 2026 sostituisce il testo del 18 agosto 2026. L'uso continuato dell'app dopo la pubblicazione indica accettazione dei Termini aggiornati.",
             ],
           },
         ],
