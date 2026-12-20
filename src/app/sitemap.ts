@@ -59,6 +59,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.85,
     },
+    {
+      url: `${siteUrl}/strumenti/calcolatore-ciclo-90-giorni`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.85,
+    },
     ...getAllLegalSitemapEntries().map((entry) => ({
       url: `${siteUrl}${entry.path}`,
       lastModified: entry.lastModified ? new Date(entry.lastModified) : now,

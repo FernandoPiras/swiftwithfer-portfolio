@@ -209,7 +209,8 @@ export const siteConfig = {
     {
       year: "2026",
       title: "AndroMetrics",
-      description: "Prodotto medicale premium live su App Store, con standard di qualità enterprise.",
+      description:
+        "App iOS e iPadOS per il benessere maschile informativo, live su App Store — v1.2.0.",
     },
     {
       year: "2026",
@@ -240,24 +241,29 @@ export const siteConfig = {
     {
       id: "andrometrics",
       name: "AndroMetrics",
-      tagline: "Qualità medicale, chiarezza ogni giorno",
+      tagline: "Benessere maschile, chiarezza ogni giorno",
       description:
-        "App medicale premium per fertilità e benessere maschile: tracking quotidiano, score 0–100, grafici, HealthKit, AI Coach, referti con OCR e report PDF. Local-first e privacy by design — chiarezza clinica senza complessità da laboratorio.",
+        "App iOS e iPadOS per il benessere maschile informativo: UI a card chiare, Score Hero 0–100, ciclo 90 giorni, HealthKit, 2 messaggi AI Coach gratuiti e report PDF A4. Local-first e privacy by design — v1.2.0.",
       outcomes: [
-        "Tracking e score giornaliero chiari",
-        "Valutazione 5.0 su App Store",
-        "Report PDF, AI Coach e privacy protetta",
+        "Score Hero 0–100 su iPhone e iPad",
+        "2 messaggi AI Coach gratis + anteprima insight",
+        "Report PDF A4, Lifetime e privacy sul dispositivo",
       ],
       architecture:
-        "App SwiftUI local-first (App Group + sync opzionale iCloud KVS), HealthKit in lettura, Vision OCR on-device, AI Coach via proxy API, WidgetKit e StoreKit 2. Firebase solo per snapshot TTC di coppia opzionali — i dati di tracking restano sul dispositivo.",
+        "App SwiftUI local-first (App Group + sync opzionale iCloud KVS), layout nativo iPhone e iPad, HealthKit in lettura, Vision OCR on-device, AI Coach via proxy API, WidgetKit e StoreKit 2. Firebase solo per snapshot TTC di coppia opzionali — i dati di tracking restano sul dispositivo.",
       icon: "/images/apps/andrometrics/icon.png",
       wordmark: "/images/apps/andrometrics/wordmark.png",
       wordmarkSize: { width: 1208, height: 230 },
       wordmarkInk: "on-dark",
       screenshots: [
-        "/images/apps/andrometrics/screenshot-1.webp",
-        "/images/apps/andrometrics/screenshot-2.webp",
-        "/images/apps/andrometrics/screenshot-3.webp",
+        "/images/apps/andrometrics/screenshot-1-v120.webp",
+        "/images/apps/andrometrics/screenshot-2-v120.webp",
+        "/images/apps/andrometrics/screenshot-3-v120.webp",
+      ],
+      screenshotAlts: [
+        "AndroMetrics v1.2.0 — Score Hero 0–100 su iPhone",
+        "AndroMetrics v1.2.0 — Monitoraggio quotidiano su iPhone",
+        "AndroMetrics v1.2.0 — AI Coach su iPhone",
       ],
       technologies: [
         "SwiftUI",
@@ -271,11 +277,14 @@ export const siteConfig = {
       appStoreUrl:
         "https://apps.apple.com/it/app/andrometrics-fertility/id6758244167",
       websiteUrl: "/legal/andrometrics",
+      toolHref: "/strumenti/calcolatore-ciclo-90-giorni",
+      toolLinkLabel: "Calcolatore Ciclo 90 Giorni",
       status: "published",
+      statusLabel: "Pubblicata · v1.2.0",
       featured: true,
       demoVideo: {
         src: "/videos/andrometrics-demo.mp4",
-        poster: "/images/apps/andrometrics/screenshot-1.webp",
+        poster: "/images/apps/andrometrics/screenshot-1-v120.webp",
         title: "AndroMetrics in uso reale su iPhone",
       },
       appStoreRating: { average: 5, count: 4 },

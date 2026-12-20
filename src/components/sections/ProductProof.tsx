@@ -16,7 +16,7 @@ export function ProductProof() {
       id="proof"
       eyebrow="Prova"
       title="Un prodotto live, non una slide"
-      subtitle="La tesi della Hero si dimostra qui: dal problema reale al sistema in produzione."
+      subtitle="AndroMetrics v1.2.0: Score Hero 0–100, UI a card chiare e ciclo 90 giorni — un prodotto live, verificabile."
       tone="surface"
     >
       <div className="space-y-0">

@@ -76,6 +76,14 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  href="/strumenti/calcolatore-ciclo-90-giorni"
+                  className="transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                >
+                  Calcolatore Ciclo 90 Giorni
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/apps/cielostorie"
                   className="transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                 >

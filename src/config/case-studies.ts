@@ -93,91 +93,160 @@ export const caseStudies: CaseStudyContent[] = [
     slug: "andrometrics",
     appId: "andrometrics",
     positioning:
-      "Un'app medicale premium che traduce dati di fertilità e benessere maschile in insight chiari, protetti e utilizzabili ogni giorno.",
+      "Un'app iOS e iPadOS per il benessere maschile informativo: traduce tracking, abitudini e ciclo 90 giorni in uno Score Hero 0–100 chiaro, protetto e usabile ogni giorno.",
     problem:
-      "Monitorare la fertilità maschile richiede continuità e chiarezza. Fogli, app generiche e referti sparsi non costruiscono un quadro clinico nel tempo: i dati restano frammentati, difficili da interpretare e poco utili per decisioni consapevoli.",
+      "Seguire fertilità e benessere maschile richiede continuità. Fogli, app generiche e referti sparsi non costruiscono un quadro nel tempo: i dati restano frammentati, difficili da leggere e poco utili per abitudini consapevoli.",
     solution:
-      "AndroMetrics centralizza tracking, abitudini, farmaci e referti in un'unica esperienza iOS. Ogni giorno calcola uno score 0–100, mostra grafici evolutivi, AI Coach e report PDF. Local-first, HealthKit in lettura e privacy by design: qualità medicale senza complessità da laboratorio.",
+      "AndroMetrics v1.2.0 centralizza tracking, abitudini, farmaci e referti in un'esperienza nativa su iPhone e iPad. La nuova UI a card chiare mette lo Score Hero 0–100 in primo piano. Il piano base include 2 messaggi AI Coach e l'anteprima dell'insight giornaliero. Report PDF A4 ridisegnato, piani mensile e annuale e Accesso a Vita. Local-first, HealthKit in lettura e privacy by design — strumento informativo, non diagnostico.",
     architecture:
-      "Local-first su App Group, sync opzionale via iCloud KVS; Firebase solo per snapshot TTC di coppia. OCR on-device, AI Coach via proxy.",
+      "Local-first su App Group, layout nativo iPhone e iPad, sync opzionale via iCloud KVS; Firebase solo per snapshot TTC di coppia. OCR on-device, AI Coach via proxy.",
     architectureFlow: [
       "Utente",
-      "App iOS",
+      "App iOS / iPadOS",
       "Tracking locale",
       "iCloud KVS",
-      "Score & Grafici",
-      "Report PDF",
+      "Score Hero & Grafici",
+      "Report PDF A4",
     ],
     features: [
+      "UI clinica a card chiare con Score Hero 0–100 in primo piano",
+      "Esperienza nativa su iPhone e iPad",
       "Tracking quotidiano di parametri e abitudini",
-      "Score fertilità 0–100 immediato e leggibile",
+      "Ciclo fisiologico di 90 giorni in 3 fasi leggibili",
       "Grafici, trend e statistiche nel tempo",
       "Import HealthKit (passi, sonno e metriche correlate)",
-      "Registro farmaci e aderenza",
-      "AI Coach con insight personalizzati",
-      "Report PDF esportabili",
+      "2 messaggi AI Coach gratuiti nel piano base",
+      "Anteprima gratuita dell'insight giornaliero",
+      "Report PDF A4 ridisegnato ed esportabile",
       "OCR Vision per digitalizzare i referti",
+      "Registro farmaci e aderenza",
       "Modalità TTC di coppia (share locale + snapshot cloud opzionale)",
       "Widget iOS con score a portata",
       "Privacy by design: dati di tracking sul dispositivo",
-      "Piano Premium con StoreKit 2",
+      "Premium mensile, annuale o Accesso a Vita con StoreKit 2",
+    ],
+    productVisuals: [
+      {
+        title: "Score Hero",
+        description:
+          "Punteggio benessere 0–100 in cima alla home: il numero, lo stato e il giorno del ciclo 90.",
+        layout: "hero",
+        images: [
+          {
+            src: "/images/apps/andrometrics/screenshot-1-v120.webp",
+            alt: "AndroMetrics v1.2.0 — Score Hero 0–100 su iPhone",
+            caption: "Score Hero 0–100",
+            device: "iphone",
+          },
+        ],
+      },
+      {
+        title: "Monitoraggio e Coach",
+        description:
+          "Tracking quotidiano a card chiare e AI Coach: 2 messaggi gratuiti nel piano base, poi Premium.",
+        layout: "pair",
+        images: [
+          {
+            src: "/images/apps/andrometrics/screenshot-2-v120.webp",
+            alt: "AndroMetrics v1.2.0 — Monitoraggio quotidiano su iPhone",
+            caption: "Monitoraggio",
+            device: "iphone",
+          },
+          {
+            src: "/images/apps/andrometrics/screenshot-3-v120.webp",
+            alt: "AndroMetrics v1.2.0 — AI Coach su iPhone",
+            caption: "AI Coach",
+            device: "iphone",
+          },
+        ],
+      },
+      {
+        title: "Andamento dello score",
+        description:
+          "Dettaglio 0–100 nel tempo, allineato al trend del ciclo e ai valori del giorno.",
+        layout: "hero",
+        images: [
+          {
+            src: "/images/apps/andrometrics/screenshot-score-v120.webp",
+            alt: "AndroMetrics v1.2.0 — Dettaglio score su iPhone",
+            caption: "Dettaglio score",
+            device: "iphone",
+          },
+        ],
+      },
+      {
+        title: "iPad nativo",
+        description:
+          "La stessa Score Hero e le card principali, con layout pensato per iPad.",
+        layout: "hero",
+        images: [
+          {
+            src: "/images/apps/andrometrics/screenshot-ipad-v120.webp",
+            alt: "AndroMetrics v1.2.0 — Score Hero 0–100 su iPad",
+            caption: "Pannello su iPad",
+            device: "ipad",
+          },
+        ],
+      },
     ],
     decisions: [
       {
-        title: "SwiftUI per UI medicale",
-        reason: "Chiarezza e fiducia in un contesto di salute sensibile.",
+        title: "SwiftUI per UI a card chiare",
+        reason: "Chiarezza e fiducia in un contesto di benessere personale, su iPhone e iPad.",
+      },
+      {
+        title: "Score Hero 0–100 in primo piano",
+        reason: "Il numero del giorno deve essere il primo segnale, non un dettaglio in fondo alla home.",
       },
       {
         title: "Local-first + iCloud KVS",
         reason: "Continuità tra dispositivi Apple senza caricare il tracking su un backend generico.",
       },
       {
-        title: "Vision per i referti",
-        reason: "OCR on-device: da documento cartaceo a dati strutturati, senza frizione.",
+        title: "AI Coach con 2 messaggi gratuiti",
+        reason: "Far provare il Coach e l'anteprima insight senza forzare subito il Premium.",
       },
       {
-        title: "AI Coach via proxy API",
-        reason: "Insight e chat premium con consenso esplicito, senza esporre il tracking grezzo.",
-      },
-      {
-        title: "StoreKit 2 per Premium",
-        reason: "Monetizzazione nativa, stabile e conforme alle policy Apple.",
+        title: "StoreKit 2: mensile, annuale, Lifetime",
+        reason: "Monetizzazione nativa, con Accesso a Vita oltre agli abbonamenti.",
       },
       {
         title: "Privacy by design",
-        reason: "Sicurezza e discrezione come requisito di prodotto, non add-on.",
+        reason: "Sicurezza e discrezione come requisito di prodotto, non add-on. Linguaggio informativo, non diagnostico.",
       },
     ],
     productTimeline: [...PRODUCT_TIMELINE],
     qualitySignals: [
       "Live su App Store",
-      "Aggiornamenti continui",
+      "v1.2.0",
+      "iPhone e iPad",
       "Privacy first",
       "Local-first",
       "Prodotto in produzione",
     ],
-    capabilities: ["Sicurezza", "Performance", "Accessibilità", "HealthKit"],
+    capabilities: ["Sicurezza", "Performance", "Accessibilità", "HealthKit", "iPadOS"],
     challenges: [
-      "Comunicare dati sensibili con linguaggio chiaro e rassicurante",
+      "Comunicare dati sensibili con linguaggio chiaro, informativo e non diagnostico",
+      "Portare Score Hero e card su iPhone e iPad senza perdere gerarchia",
       "Restare local-first senza sacrificare continuità multi-dispositivo",
-      "Trasformare referti eterogenei in dati strutturati con OCR",
-      "Bilanciare profondità analitica, AI Coach e semplicità d'uso quotidiana",
+      "Bilanciare 2 messaggi AI Coach gratuiti, anteprima insight e piano Premium",
     ],
     results: [
       "Valutazione 5.0 su App Store",
-      "Recensioni verificate da utenti reali",
-      "UX medicale riconosciuta per chiarezza e affidabilità",
-      "Prodotto live con tracking, HealthKit, AI Coach, report e piano Premium",
+      "v1.2.0 con UI a card, Score Hero 0–100 e supporto iPhone e iPad",
+      "Piano base con 2 messaggi AI Coach e anteprima dell'insight giornaliero",
+      "Report PDF A4, Lifetime e privacy sul dispositivo",
     ],
     trustSignals: [
       "App Store 5.0",
+      "v1.2.0",
+      "iPhone + iPad",
       "Privacy first",
       "Local-first",
-      "Report PDF",
-      "Aggiornamenti continui",
+      "Informativo, non diagnostico",
     ],
     seoDescription:
-      "Case study AndroMetrics: app iOS medicale per tracking fertilità maschile, score 0–100, HealthKit, AI Coach, report PDF e privacy local-first.",
+      "Case study AndroMetrics v1.2.0: app iOS e iPadOS per benessere maschile informativo, Score Hero 0–100, ciclo 90 giorni, AI Coach, report PDF A4 e privacy local-first.",
   },
   {
     slug: "preventivorapido",

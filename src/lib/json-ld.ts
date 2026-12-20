@@ -10,6 +10,11 @@ import type { LegalApp, LegalDocument } from "@/config/legal/types";
 import type { ServizioPage } from "@/config/servizi";
 import { serviziHub, servizioPages } from "@/config/servizi";
 import {
+  CICLO_90_PATH,
+  ciclo90Faq,
+  ciclo90Seo,
+} from "@/config/ciclo-90-giorni";
+import {
   PREVENTIVO_GENERATOR_PATH,
   preventivoGeneratorFaq,
   preventivoGeneratorSeo,
@@ -914,6 +919,93 @@ export function buildLegalDocumentJsonLd(app: LegalApp, document: LegalDocument)
             item: pageUrl,
           },
         ],
+      },
+    ],
+  };
+}
+
+export function buildCiclo90JsonLd() {
+  const siteUrl = getSiteUrl();
+  const pageUrl = `${siteUrl}${CICLO_90_PATH}`;
+  const app = siteConfig.apps.find((item) => item.id === "andrometrics");
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${pageUrl}/#breadcrumb`,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: siteUrl },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "AndroMetrics",
+            item: `${siteUrl}/apps/andrometrics`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: "Calcolatore Ciclo 90 Giorni",
+            item: pageUrl,
+          },
+        ],
+      },
+      {
+        "@type": "WebPage",
+        "@id": `${pageUrl}/#webpage`,
+        url: pageUrl,
+        name: ciclo90Seo.title,
+        description: ciclo90Seo.description,
+        inLanguage: "it-IT",
+        isPartOf: { "@id": `${siteUrl}/#website` },
+        breadcrumb: { "@id": `${pageUrl}/#breadcrumb` },
+      },
+      {
+        "@type": ["WebApplication", "SoftwareApplication"],
+        "@id": `${pageUrl}/#webapp`,
+        name: "Calcolatore Ciclo 90 Giorni",
+        url: pageUrl,
+        description: ciclo90Seo.description,
+        applicationCategory: "LifestyleApplication",
+        operatingSystem: "Web",
+        browserRequirements: "Requires JavaScript. Requires HTML5.",
+        inLanguage: "it-IT",
+        isAccessibleForFree: true,
+        offers: {
+          "@type": "Offer",
+          price: "0",
+          priceCurrency: "EUR",
+          url: pageUrl,
+        },
+        author: { "@id": `${siteUrl}/#person` },
+        publisher: { "@id": `${siteUrl}/#person` },
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": `${siteUrl}/apps/andrometrics/#app`,
+        name: app?.name ?? "AndroMetrics",
+        operatingSystem: "iOS, iPadOS",
+        applicationCategory: "LifestyleApplication",
+        url: app?.appStoreUrl ?? `${siteUrl}/apps/andrometrics`,
+        offers: {
+          "@type": "Offer",
+          price: "0",
+          priceCurrency: "EUR",
+          url: app?.appStoreUrl ?? `${siteUrl}/apps/andrometrics`,
+        },
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${pageUrl}/#faq`,
+        mainEntity: ciclo90Faq.map((item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        })),
       },
     ],
   };
