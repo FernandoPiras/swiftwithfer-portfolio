@@ -101,11 +101,11 @@ function summaryFor(doc: CieloStorieLegalDocument): { title: string; body: strin
       return doc.locale === "it"
         ? {
             title: "In sintesi",
-            body: "Nessun account Family Plus con password. Disinstalla per wipe locale; i partecipanti possono lasciare lo spazio famiglia. ICloud condiviso non è cancellabile da remoto dallo sviluppatore.",
+            body: "Nessuna password Family Plus. «Elimina account e tutti i dati» cancella i dati locali e, se sei connesso, l’account Supabase. Se restano altri owner, lo spazio condiviso può restare. Gli spazi Apple legacy seguono anche le regole iCloud.",
           }
         : {
             title: "At a glance",
-            body: "No Family Plus password account. Uninstall for a local wipe; participants can leave the family space. Shared iCloud cannot be remotely erased by the developer.",
+            body: "No Family Plus password. “Delete account and all data” erases local data and, if you are signed in, the Supabase account. If other owners remain, the shared space may stay. Legacy Apple spaces also follow iCloud rules.",
           };
   }
 }
@@ -163,13 +163,13 @@ function contactCopy(doc: CieloStorieLegalDocument): {
       return doc.locale === "it"
         ? {
             heading: "Domande sull’eliminazione?",
-            body: "Scrivi indicando se sei organizzatore o partecipante. Non possiamo cancellare da remoto i dati iCloud di terzi.",
+            body: "Scrivi indicando se sei owner, editor o viewer. Non possiamo cancellare da remoto i dati cloud di altri partecipanti, né i record iCloud di terzi su uno spazio legacy.",
             primaryLabel: "Scrivi al supporto",
             secondaryLabel: "Tutti i documenti",
           }
         : {
             heading: "Questions about deletion?",
-            body: "Email us and say whether you are organizer or participant. We cannot remotely delete third parties’ iCloud data.",
+            body: "Email us and say whether you are owner, editor, or viewer. We cannot remotely delete other participants’ cloud data, or third parties’ iCloud records on a legacy space.",
             primaryLabel: "Email support",
             secondaryLabel: "All legal pages",
           };
