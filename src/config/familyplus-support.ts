@@ -40,7 +40,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
     lead:
       "Aiuto per Family Plus su iPhone (iOS): La Famiglia, iCloud, sincronizzazione, Casa, Spesa, Calendario, Attività, Tavola, Memoria, Bilancio, ricorrenze, promemoria e programma notifiche, lingua e scelte pubblicitarie.",
     updatedLabel: "Ultimo aggiornamento",
-    updatedDisplay: "11 ottobre 2026",
+    updatedDisplay: "26 dicembre 2026",
     updatedISO: FAMILYPLUS_SUPPORT_UPDATED_ISO,
     tocLabel: "Indice",
     languageLabel: "Lingua",
@@ -207,7 +207,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "FAQ — Come elimino i dati di Family Plus?",
         paragraphs: [
           [
-            "Non esiste un account Family Plus con password. Disinstallare l’app rimuove i dati locali da quel dispositivo. I partecipanti possono lasciare lo spazio famiglia da Altro → La Famiglia. I contenuti già in iCloud restano sotto Apple e gli altri partecipanti. Dettagli: ",
+            "Non c’è una password Family Plus. In Centro di controllo, «Elimina account e tutti i dati» cancella i dati locali e, se sei connesso, l’account Supabase e i dati cloud collegati. Dettagli: ",
             { href: FAMILYPLUS_DELETE_DATA_PATH, label: "Eliminazione dati" },
             ".",
           ],
@@ -245,7 +245,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "FAQ — Serve un account Family Plus? Serve iCloud?",
         paragraphs: [
           [
-            "Non c’è un account email/password Family Plus. Per la condivisione famiglia e la sync tra dispositivi serve tipicamente iCloud. Senza iCloud puoi comunque usare molte funzioni in locale sul singolo dispositivo.",
+            "Non c’è una password Family Plus. L’app funziona in locale senza account. Per la sincronizzazione cross-platform puoi accedere con Apple, Google o Email Magic Link e usare un codice invito a 6 caratteri. Il ruolo viewer può vedere i contenuti condivisi, incluso Bilancio, senza modificarli.",
           ],
         ],
       },
@@ -273,7 +273,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
     lead:
       "Help for Family Plus on iPhone (iOS): The Family, iCloud, sync, Family Home, Shopping, Calendar, Tasks, Family Table, Family Memory, Budget, occasions, reminders and notification schedule, language, and advertising privacy choices.",
     updatedLabel: "Last updated",
-    updatedDisplay: "October 11, 2026",
+    updatedDisplay: "December 26, 2026",
     updatedISO: FAMILYPLUS_SUPPORT_UPDATED_ISO,
     tocLabel: "Contents",
     languageLabel: "Language",
@@ -443,7 +443,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "FAQ — How do I delete Family Plus data?",
         paragraphs: [
           [
-            "There is no Family Plus password account. Uninstalling removes local app data from that device. Participants can leave the family space from More → The Family. Content already in iCloud remains under Apple and other participants. Details: ",
+            "There is no Family Plus password. In Control Center, “Delete account and all data” erases local data and, if you are signed in, the Supabase account and linked cloud data. Details: ",
             { href: FAMILYPLUS_DELETE_DATA_EN_PATH, label: "Data deletion" },
             ".",
           ],
@@ -481,7 +481,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "FAQ — Do I need a Family Plus account? Do I need iCloud?",
         paragraphs: [
           [
-            "There is no Family Plus email/password account. Family sharing and cross-device sync typically need iCloud. Without iCloud you can still use many features locally on one device.",
+            "There is no Family Plus password. The app works locally without an account. Cross-platform sync can use Apple, Google, or Email Magic Link and a 6-character invite code. A viewer can read shared content, including Budget, without editing it.",
           ],
         ],
       },

@@ -389,14 +389,14 @@ export const siteConfig = {
       name: "Family Plus",
       tagline: "Tutta la famiglia. Tutto in un posto.",
       description:
-        "La vita di famiglia, raccolta con calma. Casa, Tavola, Memoria, Bilancio, La Famiglia, Io e Centro di controllo — pensata per iPhone, local-first, condivisa via iCloud. Gratuita. Senza account custom.",
+        "La vita di famiglia, raccolta con calma. Casa, Tavola, Memoria, Bilancio, La Famiglia, Io e Centro di controllo — local-first, con sync cross-platform pronta per iOS e Android, anche su iPad. Gratuita.",
       outcomes: [
-        "Live su App Store — v1.1.3",
-        "Pensata per iPhone, esperienza portrait",
-        "Local-first · CloudKit · gratis",
+        "v1.2.0 — sync cross-platform iOS/Android ready",
+        "iPhone e iPad",
+        "Local-first · Supabase opzionale · gratis",
       ],
       architecture:
-        "SwiftUI + SwiftData local-first; CloudKit CKShare per La Famiglia; Bilancio local-first con sync CloudKit quando serve; Notification Schedule locale sul dispositivo; AdMob + UMP — senza ATT, senza abbonamenti, senza backend custom.",
+        "SwiftUI + SwiftData local-first; sync famiglia opzionale su Supabase con codice invito; Notification Schedule locale; AdMob + UMP con App Tracking Transparency; senza abbonamenti.",
       icon: "/images/apps/familyplus/icon-v113.png",
       wordmark: "/images/apps/familyplus/wordmark-dark.png",
       wordmarkLight: "/images/apps/familyplus/wordmark-light.png",

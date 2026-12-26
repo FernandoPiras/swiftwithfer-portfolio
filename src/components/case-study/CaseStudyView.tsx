@@ -247,8 +247,8 @@ function ProductLegalLinks({ appId }: { appId: CaseStudyContent["appId"] }) {
         Privacy e fiducia
       </h2>
       <p className="mb-6 max-w-2xl text-sm text-muted">
-        Local-first. iCloud quando serve. Nessun account custom. Documentazione
-        ufficiale allineata a Family Plus v1.1.3.
+        Local-first. Sync Supabase opzionale. Account Apple, Google o Email. Documentazione
+        ufficiale allineata a Family Plus v1.2.0.
       </p>
       <ul className="flex flex-wrap gap-2">
         {links.map((link) => (

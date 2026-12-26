@@ -53,9 +53,9 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
     eyebrow: "Family Plus",
     title: "Informativa sulla privacy",
     lead:
-      "Questa informativa descrive come Family Plus tratta le informazioni nell’app iPhone (iOS): contenuti di famiglia gestiti in locale e via iCloud/CloudKit, preferenze sul dispositivo, notifiche (incluso il programma dei promemoria), e l’uso di Google AdMob e Google User Messaging Platform (UMP) per la pubblicità.",
+      "Questa informativa descrive come Family Plus tratta le informazioni nell’app per iPhone e iPad: contenuti di famiglia gestiti in locale, sincronizzazione cloud cross-platform opzionale tramite Supabase, preferenze sul dispositivo, notifiche (incluso il programma dei promemoria), la richiesta App Tracking Transparency e l’uso di Google AdMob e Google User Messaging Platform (UMP) per la pubblicità.",
     updatedLabel: "Ultimo aggiornamento",
-    updatedDisplay: "11 ottobre 2026",
+    updatedDisplay: "26 dicembre 2026",
     updatedISO: FAMILYPLUS_PRIVACY_UPDATED_ISO,
     tocLabel: "Indice",
     languageLabel: "Lingua",
@@ -67,11 +67,11 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
     breadcrumbCurrent: "Privacy Family Plus",
     metaTitle: "Family Plus — Privacy Policy",
     metaDescription:
-      "Informativa privacy di Family Plus: dati locali, iCloud/CloudKit, condivisione famiglia, Google AdMob, UMP e scelte pubblicitarie.",
+      "Informativa privacy di Family Plus: dati locali, sync Supabase opzionale, account Apple/Google/Email, eliminazione account e dati dall’app, Google AdMob, UMP, ATT e scelte pubblicitarie.",
     contactEmail,
     summaryTitle: "In sintesi",
     summaryBody:
-      "Family Plus è local-first: i contenuti di famiglia restano sul dispositivo e possono sincronizzarsi tramite iCloud/CloudKit di Apple. L’app integra Google AdMob e UMP per la pubblicità. I contenuti di famiglia non vengono inviati a Google per creare annunci. Non c’è un account Family Plus con password: l’identità di condivisione passa da Apple/iCloud.",
+      "Family Plus è local-first: i contenuti di famiglia restano sul dispositivo. La condivisione tra iPhone, iPad e, quando disponibile, Android può usare un account opzionale (Apple, Google o Email Magic Link) e un codice invito a 6 caratteri, con sincronizzazione Supabase. L’app integra Google AdMob e UMP e chiede App Tracking Transparency prima di usare l’identificativo pubblicitario. I contenuti di famiglia non vengono inviati a Google per creare annunci. Non c’è una password Family Plus gestita da noi.",
     sections: [
       {
         id: "introduzione",
@@ -153,13 +153,16 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
       },
       {
         id: "icloud",
-        heading: "6. iCloud e CloudKit",
+        heading: "6. Sincronizzazione cloud e account opzionale",
         paragraphs: [
           [
-            "Quando usi le funzioni di condivisione/sincronizzazione famiglia, Family Plus si appoggia all’infrastruttura iCloud/CloudKit di Apple. L’accesso dipende dall’account iCloud e dalle impostazioni del dispositivo.",
+            "Family Plus resta utilizzabile senza account. Se attivi la sincronizzazione famiglia cross-platform, l’app può usare Supabase (autenticazione, database PostgreSQL, Realtime e storage privato degli allegati) dopo un accesso opzionale con Sign in with Apple, Google o Email Magic Link. La sessione resta sul dispositivo nel Keychain.",
           ],
           [
-            "I contenuti di Bilancio collegati a uno spazio famiglia possono sincronizzarsi tramite CloudKit nello stesso container iCloud dell’app, con ambito famiglia o privato a seconda della visibilità che imposti. La sync è eventuale e dipende da iCloud, rete e stato della condivisione.",
+            "Lo spazio famiglia si condivide con un codice invito a 6 caratteri. I ruoli owner, editor e viewer regolano chi può modificare i contenuti condivisi. I record di Bilancio rispettano la visibilità condivisa o privata. Gli allegati di Memoria possono essere caricati su un bucket privato e conservati anche in cache locale.",
+          ],
+          [
+            "Finché uno spazio non è attivato su Supabase, la condivisione Apple può ancora usare iCloud/CloudKit. La sync è eventuale e dipende da rete, account e stato dello spazio.",
           ],
           [
             "Apple tratta i dati secondo la propria informativa: ",
@@ -259,10 +262,10 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "13. Pubblicità personalizzata e non personalizzata",
         paragraphs: [
           [
-            "A seconda del consenso e delle regole applicabili, Google può servire annunci personalizzati dove consentito, oppure annunci non personalizzati/limitati. Family Plus non implementa una richiesta App Tracking Transparency (ATT) nella configurazione attuale: non chiediamo il permesso di tracciamento Apple per l’IDFA.",
+            "A seconda del consenso e delle regole applicabili, Google può servire annunci personalizzati dove consentito, oppure annunci non personalizzati/limitati. Family Plus chiede il permesso App Tracking Transparency (ATT) di Apple, in coerenza con Google AdMob e UMP, prima di un eventuale uso dell’identificativo pubblicitario.",
           ],
           [
-            "L’assenza di ATT non equivale a “nessuna pubblicità”: gli annunci possono comunque essere mostrati nei limiti tecnici e giuridici previsti da Google e dal consenso UMP.",
+            "Se rifiuti ATT o limiti il tracciamento, gli annunci possono comunque essere mostrati nei limiti tecnici e giuridici previsti da Google e dal consenso UMP. I contenuti di famiglia non entrano nel profilo pubblicitario.",
           ],
         ],
       },
@@ -315,13 +318,13 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
       },
       {
         id: "cancellazione",
-        heading: "18. Eliminazione dei dati locali e disinstallazione",
+        heading: "18. Eliminazione account, dati e disinstallazione",
         paragraphs: [
           [
-            "Disinstallare Family Plus rimuove i dati locali dell’app dal dispositivo. Contenuti già sincronizzati in iCloud/CloudKit o presenti su altri dispositivi dei partecipanti possono restare secondo le regole Apple e lo stato della share.",
+            "In Centro di controllo e nella sezione account di La Famiglia puoi usare «Elimina account e tutti i dati». Senza account, l’azione cancella i dati locali. Con una sessione Supabase, cancella anche l’account e i dati cloud collegati, dopo una doppia conferma. Disinstallare Family Plus rimuove i dati locali di quel dispositivo.",
           ],
           [
-            "Per rimuovere dati da uno spazio condiviso potrebbe essere necessario agire come organizzatore, lasciare la famiglia o usare i controlli iCloud del dispositivo. Non esiste un “account Family Plus” centralizzato da eliminare presso di noi. Guida dedicata: ",
+            "La stessa eliminazione si può chiedere al supporto. Guida dedicata: ",
             { href: FAMILYPLUS_DELETE_DATA_PATH, label: "Eliminazione dati" },
             ".",
           ],
@@ -419,9 +422,9 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
     eyebrow: "Family Plus",
     title: "Privacy Policy",
     lead:
-      "This policy describes how Family Plus handles information in the iPhone (iOS) app: family content managed locally and via iCloud/CloudKit, on-device preferences, notifications (including the reminder schedule), and Google AdMob plus Google User Messaging Platform (UMP) for advertising.",
+      "This policy describes how Family Plus handles information in the iPhone and iPad app: family content managed locally, optional cross-platform cloud sync through Supabase, on-device preferences, notifications (including the reminder schedule), the App Tracking Transparency prompt, and Google AdMob plus Google User Messaging Platform (UMP) for advertising.",
     updatedLabel: "Last updated",
-    updatedDisplay: "October 11, 2026",
+    updatedDisplay: "December 26, 2026",
     updatedISO: FAMILYPLUS_PRIVACY_UPDATED_ISO,
     tocLabel: "Contents",
     languageLabel: "Language",
@@ -433,11 +436,11 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
     breadcrumbCurrent: "Family Plus Privacy",
     metaTitle: "Family Plus — Privacy Policy",
     metaDescription:
-      "Family Plus Privacy Policy: local data, iCloud/CloudKit, family sharing, Google AdMob, UMP, and advertising choices.",
+      "Family Plus Privacy Policy: local data, optional Supabase sync, Apple/Google/Email account, in-app account and data deletion, Google AdMob, UMP, ATT, and advertising choices.",
     contactEmail,
     summaryTitle: "In short",
     summaryBody:
-      "Family Plus is local-first: family content stays on device and may sync through Apple iCloud/CloudKit. The app integrates Google AdMob and UMP for ads. Family content is not sent to Google as ad creative payload. There is no Family Plus password account—sharing identity goes through Apple/iCloud.",
+      "Family Plus is local-first: family content stays on device. Family sharing across iPhone, iPad, and later Android can use an optional account (Apple, Google, or Email Magic Link) and a 6-character invite code, with Supabase sync. The app integrates Google AdMob and UMP and asks for App Tracking Transparency before using the advertising identifier. Family content is not sent to Google as ad creative payload. We do not operate a Family Plus password.",
     sections: [
       {
         id: "introduction",
@@ -519,13 +522,16 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
       },
       {
         id: "icloud",
-        heading: "6. iCloud and CloudKit",
+        heading: "6. Cloud sync and optional account",
         paragraphs: [
           [
-            "When you use family sharing/sync features, Family Plus relies on Apple’s iCloud/CloudKit infrastructure. Access depends on the iCloud account and device settings.",
+            "Family Plus remains usable without an account. If you turn on cross-platform family sync, the app may use Supabase (authentication, PostgreSQL, Realtime, and private attachment storage) after optional Sign in with Apple, Google, or Email Magic Link. The session stays on device in the Keychain.",
           ],
           [
-            "Budget content linked to a family space may sync through CloudKit in the app’s iCloud container, with family or private scope depending on the visibility you set. Sync is eventual and depends on iCloud, network, and share state.",
+            "A family space is shared with a 6-character invite code. Owner, editor, and viewer roles control who can edit shared content. Budget records keep shared or private visibility. Memory attachments may upload to a private bucket and stay in a local cache.",
+          ],
+          [
+            "Until a space is activated on Supabase, Apple sharing may still use iCloud/CloudKit. Sync is eventual and depends on network, account, and space state.",
           ],
           [
             "Apple processes data under its own policy: ",
@@ -625,10 +631,10 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "13. Personalized and non-personalized ads",
         paragraphs: [
           [
-            "Depending on consent and applicable rules, Google may serve personalized ads where permitted, or non-personalized/limited ads. Family Plus does not implement an App Tracking Transparency (ATT) prompt in the current configuration: we do not request Apple’s tracking permission for IDFA.",
+            "Depending on consent and applicable rules, Google may serve personalized ads where permitted, or non-personalized/limited ads. Family Plus asks for Apple’s App Tracking Transparency (ATT) permission, aligned with Google AdMob and UMP, before any use of the advertising identifier.",
           ],
           [
-            "Lack of ATT does not mean “no ads”: ads may still appear within Google’s and UMP consent constraints.",
+            "If you decline ATT or limit tracking, ads may still appear within Google’s and UMP consent constraints. Family content is not used for ad profiling.",
           ],
         ],
       },
@@ -681,13 +687,13 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
       },
       {
         id: "deletion",
-        heading: "18. Deleting local data and uninstalling",
+        heading: "18. Deleting the account, data, and uninstalling",
         paragraphs: [
           [
-            "Uninstalling Family Plus removes the app’s local data from that device. Content already synced in iCloud/CloudKit or present on other participants’ devices may remain under Apple’s rules and share state.",
+            "In Control Center and in the account section of The Family you can use “Delete account and all data”. Without an account, the action deletes local data. With a Supabase session, it also deletes the account and linked cloud data, after a double confirmation. Uninstalling Family Plus removes that device’s local data.",
           ],
           [
-            "Removing shared-space data may require organizer actions, leaving the family, or iCloud controls. There is no centralized Family Plus account to delete with us. Dedicated guide: ",
+            "You can request the same deletion from support. Dedicated guide: ",
             { href: FAMILYPLUS_DELETE_DATA_EN_PATH, label: "Data deletion" },
             ".",
           ],

@@ -116,7 +116,7 @@ export const legalApps: readonly LegalApp[] = [
     id: "familyplus",
     name: "Family Plus",
     blurb:
-      "Organizer famigliare local-first con iCloud/CloudKit: privacy, termini, supporto ed eliminazione dati dell’app iPhone (iOS), inclusa la pubblicità AdMob/UMP.",
+      "Organizer famigliare local-first con sync Supabase opzionale: privacy, termini, supporto ed eliminazione dati per iPhone e iPad, inclusa la pubblicità AdMob/UMP e ATT.",
     icon: "/images/apps/familyplus/icon-v113.png",
     caseStudyHref: "/apps/familyplus",
     documents: [
@@ -127,9 +127,9 @@ export const legalApps: readonly LegalApp[] = [
         hubLabel: "Privacy Policy",
         metaTitle: "Family Plus — Privacy Policy",
         metaDescription:
-          "Informativa privacy di Family Plus: dati locali, iCloud/CloudKit, condivisione famiglia, Google AdMob, UMP e scelte pubblicitarie.",
+          "Informativa privacy di Family Plus: dati locali, sync Supabase opzionale, account Apple/Google/Email, eliminazione account e dati dall’app, Google AdMob, UMP, ATT e scelte pubblicitarie.",
         updatedISO: FAMILYPLUS_PRIVACY_UPDATED_ISO,
-        updatedDisplay: "11 ottobre 2026",
+        updatedDisplay: "26 dicembre 2026",
         sections: [],
         renderer: "familyplus-privacy",
         extraLocales: [{ label: "English", href: FAMILYPLUS_PRIVACY_EN_PATH }],
@@ -143,7 +143,7 @@ export const legalApps: readonly LegalApp[] = [
         metaDescription:
           "Termini di utilizzo di Family Plus: app gratuita con pubblicità, iCloud, spazi famiglia, contenuti utente e responsabilità.",
         updatedISO: FAMILYPLUS_TERMS_UPDATED_ISO,
-        updatedDisplay: "11 ottobre 2026",
+        updatedDisplay: "26 dicembre 2026",
         sections: [],
         renderer: "familyplus-terms",
         extraLocales: [{ label: "English", href: FAMILYPLUS_TERMS_EN_PATH }],
@@ -157,7 +157,7 @@ export const legalApps: readonly LegalApp[] = [
         metaDescription:
           "Supporto ufficiale Family Plus: famiglia iCloud, sync, moduli organizer, promemoria, lingua e privacy pubblicitaria.",
         updatedISO: FAMILYPLUS_SUPPORT_UPDATED_ISO,
-        updatedDisplay: "11 ottobre 2026",
+        updatedDisplay: "26 dicembre 2026",
         sections: [],
         renderer: "familyplus-support",
         extraLocales: [{ label: "English", href: FAMILYPLUS_SUPPORT_EN_PATH }],
@@ -169,9 +169,9 @@ export const legalApps: readonly LegalApp[] = [
         hubLabel: "Eliminazione dati",
         metaTitle: "Family Plus — Eliminazione dati",
         metaDescription:
-          "Come rimuovere i dati di Family Plus: dati locali, lasciare uno spazio famiglia, limiti di iCloud/CloudKit e disinstallazione.",
+          "Come eliminare da Family Plus i dati locali e l’eventuale account Supabase con i relativi dati cloud, direttamente dall’app o tramite il supporto.",
         updatedISO: FAMILYPLUS_DELETE_DATA_UPDATED_ISO,
-        updatedDisplay: "11 ottobre 2026",
+        updatedDisplay: "26 dicembre 2026",
         sections: [],
         renderer: "familyplus-delete-data",
         extraLocales: [

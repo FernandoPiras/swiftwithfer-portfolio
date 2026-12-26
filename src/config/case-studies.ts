@@ -431,14 +431,14 @@ export const caseStudies: CaseStudyContent[] = [
     problem:
       "Chat, note e liste sparse. L’impegno di oggi, la Spesa, la Tavola, un documento, le spese di casa — tutto importante, niente di quieto. La famiglia finisce dispersa in troppi posti.",
     solution:
-      "Family Plus è pensata per iPhone: local-first, condivisa via iCloud quando serve. Scrivi subito. Invita La Famiglia. Organizza anche Bilancio. Niente account custom. Niente abbonamenti. Solo la casa digitale della famiglia.",
+      "Family Plus è local-first e pronta per la sync cross-platform su iOS e Android, anche su iPad. Scrivi subito. Invita La Famiglia con un codice. Organizza anche Bilancio. Account opzionale. Niente abbonamenti. Solo la casa digitale della famiglia.",
     architecture:
-      "Pensata per iPhone · SwiftData local-first · CloudKit CKShare per La Famiglia · Bilancio local-first con sync CloudKit quando serve · Notification Schedule sul dispositivo · AdMob + UMP, senza ATT.",
+      "SwiftData local-first · Supabase per La Famiglia e Bilancio condiviso · codice invito a 6 caratteri · Notification Schedule sul dispositivo · AdMob + UMP con ATT · iPhone e iPad.",
     architectureFlow: [
       "Casa",
       "SwiftData locale",
       "La Famiglia",
-      "CloudKit CKShare",
+      "Supabase sync",
       "Bilancio",
       "Centro di controllo",
       "Notification Schedule",
@@ -491,7 +491,7 @@ export const caseStudies: CaseStudyContent[] = [
       {
         title: "Privacy come prodotto",
         description:
-          "I contenuti di famiglia restano tuoi. Local-first su SwiftData. CloudKit per condividere La Famiglia (e, quando attivo, i contenuti Bilancio collegati allo spazio). Pubblicità separata, senza ATT. Legal chiaro: Privacy, Termini, Supporto, Eliminazione dati.",
+          "I contenuti di famiglia restano tuoi. Local-first su SwiftData. Supabase per la sync cross-platform opzionale di La Famiglia e del Bilancio condiviso. Pubblicità separata, con richiesta ATT. Legal aggiornato: Privacy, Termini, Supporto, Eliminazione dati.",
         items: [],
       },
     ],
@@ -602,14 +602,14 @@ export const caseStudies: CaseStudyContent[] = [
           "La rete non decide se la famiglia può organizzarsi. Scrivere funziona subito.",
       },
       {
-        title: "CloudKit CKShare per La Famiglia",
+        title: "Sync cross-platform per La Famiglia",
         reason:
-          "Condivisione Apple-native — senza account Family Plus, senza backend proprietario.",
+          "Account opzionale e codice invito a 6 caratteri. SwiftData resta la copia locale.",
       },
       {
-        title: "Pensata per iPhone, portrait",
+        title: "iPhone e iPad, portrait",
         reason:
-          "Un’unica esperienza verticale, calda e coerente. Il listing resta Universal per continuità App Store.",
+          "Esperienza verticale su iPhone e iPad. Il listing resta Universal. La sync è pronta anche per Android.",
       },
       {
         title: "Centro di controllo e Notification Schedule",
@@ -622,45 +622,45 @@ export const caseStudies: CaseStudyContent[] = [
           "Niente abbonamenti. Consenso chiaro. Contenuti di famiglia separati dagli annunci.",
       },
       {
-        title: "Privacy senza ATT",
+        title: "ATT con AdMob e UMP",
         reason:
-          "Niente tracking IDFA-oriented: focus su organizer e famiglia.",
+          "La richiesta di tracciamento è allineata al consenso pubblicitario. I contenuti di famiglia restano fuori dal profilo ads.",
       },
     ],
     productTimeline: [...PRODUCT_TIMELINE],
     qualitySignals: [
       "Live su App Store",
-      "v1.1.3",
-      "Pensata per iPhone",
+      "v1.2.0",
+      "iPhone e iPad",
       "Local-first",
-      "CloudKit CKShare",
+      "Supabase",
       "IT / EN",
       "Gratuita",
     ],
-    capabilities: ["CloudKit", "Privacy", "Performance", "Accessibilità"],
+    capabilities: ["Supabase", "Privacy", "Performance", "Accessibilità", "iPad"],
     challenges: [
-      "Collaborazione famiglia affidabile con CKShare senza backend proprietario",
-      "Coerenza local-first quando iCloud non è disponibile",
+      "Collaborazione famiglia cross-platform con sync locale-first",
+      "Coerenza local-first quando la rete o l’account non sono disponibili",
       "Un tono famigliare su più superfici, senza dashboard rumorose",
       "Promemoria locali utili, con Notification Schedule sul dispositivo",
     ],
     results: [
-      "v1.1.3: glossario ufficiale, Design System V2, Bilancio come pilastro di famiglia, localizzazione certificata",
+      "v1.2.0: sync cross-platform pronta per iOS e Android, esperienza iPad, account opzionale e codice invito",
       "Galleria prodotto ufficiale: Casa, Tavola, Memoria, Io, Centro di controllo, Notifiche, La Storia",
       "Legal pubblico allineato: Privacy, Termini, Supporto, Eliminazione dati",
-      "Prodotto gratuito local-first — senza account custom né analytics SDK",
+      "Prodotto gratuito local-first — account opzionale, senza analytics SDK di profilazione famiglia",
     ],
     trustSignals: [
       "App Store",
-      "v1.1.3",
+      "v1.2.0",
       "Local-first",
-      "Pensata per iPhone",
-      "CloudKit",
+      "iPhone e iPad",
+      "Supabase",
       "IT / EN",
       "Gratis",
     ],
     seoDescription:
-      "Family Plus v1.1.3 su App Store: organizer famiglia pensato per iPhone. Casa, Tavola, Memoria, Bilancio, La Famiglia — local-first, CloudKit, gratis, privacy-first.",
+      "Family Plus v1.2.0: organizer famiglia local-first, sync cross-platform pronta per iOS e Android, esperienza iPad. Casa, Tavola, Memoria, Bilancio, La Famiglia — gratis, privacy-first.",
   },
   {
     slug: "petloversclub",

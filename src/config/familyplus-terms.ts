@@ -49,9 +49,9 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
     eyebrow: "Family Plus",
     title: "Termini di utilizzo",
     lead:
-      "Questi Termini regolano l’uso di Family Plus su iPhone (iOS): organizer famigliare local-first, condivisione via iCloud/CloudKit, promemoria e pubblicità tramite Google AdMob.",
+      "Questi Termini regolano l’uso di Family Plus su iPhone e iPad: organizer famigliare local-first, sincronizzazione cloud opzionale, promemoria e pubblicità tramite Google AdMob con richiesta App Tracking Transparency.",
     updatedLabel: "Ultimo aggiornamento",
-    updatedDisplay: "11 ottobre 2026",
+    updatedDisplay: "26 dicembre 2026",
     updatedISO: FAMILYPLUS_TERMS_UPDATED_ISO,
     tocLabel: "Indice",
     languageLabel: "Lingua",
@@ -67,7 +67,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
     contactEmail,
     summaryTitle: "In sintesi",
     summaryBody:
-      "Family Plus è gratuita e monetizzata con pubblicità (niente abbonamenti Family Plus in questi Termini). Serve iCloud per la condivisione famiglia. I contenuti che inserisci restano sotto la tua responsabilità. La sync non è garantita come servizio continuo.",
+      "Family Plus è gratuita e monetizzata con pubblicità (niente abbonamenti Family Plus in questi Termini). La condivisione famiglia può usare un account opzionale e un codice invito a 6 caratteri. I contenuti che inserisci restano sotto la tua responsabilità. La sync non è garantita come servizio continuo.",
     sections: [
       {
         id: "accettazione",
@@ -105,10 +105,10 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
       },
       {
         id: "icloud",
-        heading: "4. Requisiti iCloud",
+        heading: "4. Account opzionale e sincronizzazione",
         paragraphs: [
           [
-            "Per creare o partecipare a uno spazio famiglia sincronizzato è tipicamente necessario un account iCloud funzionante e le relative autorizzazioni di sistema. Senza iCloud, molte funzioni locali possono restare disponibili sul singolo dispositivo, ma la condivisione e la sync tra dispositivi possono non funzionare.",
+            "Le funzioni locali restano disponibili senza account. Per la sincronizzazione cross-platform puoi accedere con Apple, Google o Email Magic Link e unirti a uno spazio con un codice invito a 6 caratteri. Finché lo spazio non è attivato su Supabase, la condivisione Apple può ancora richiedere iCloud. Senza rete, le modifiche restano sul dispositivo.",
           ],
         ],
       },
@@ -321,9 +321,9 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
     eyebrow: "Family Plus",
     title: "Terms of Use",
     lead:
-      "These Terms govern use of Family Plus on iPhone (iOS): a local-first family organizer, sharing via iCloud/CloudKit, reminders, and advertising through Google AdMob.",
+      "These Terms govern use of Family Plus on iPhone and iPad: a local-first family organizer, optional cloud sync, reminders, and advertising through Google AdMob with an App Tracking Transparency prompt.",
     updatedLabel: "Last updated",
-    updatedDisplay: "October 11, 2026",
+    updatedDisplay: "December 26, 2026",
     updatedISO: FAMILYPLUS_TERMS_UPDATED_ISO,
     tocLabel: "Contents",
     languageLabel: "Language",
@@ -339,7 +339,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
     contactEmail,
     summaryTitle: "In short",
     summaryBody:
-      "Family Plus is free and monetized with ads (no Family Plus subscriptions in these Terms). iCloud is required for family sharing. Content you enter remains your responsibility. Sync is not guaranteed as an uninterrupted service.",
+      "Family Plus is free and monetized with ads (no Family Plus subscriptions in these Terms). Family sharing can use an optional account and a 6-character invite code. Content you enter remains your responsibility. Sync is not guaranteed as an uninterrupted service.",
     sections: [
       {
         id: "acceptance",
@@ -377,10 +377,10 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
       },
       {
         id: "icloud",
-        heading: "4. iCloud requirements",
+        heading: "4. Optional account and sync",
         paragraphs: [
           [
-            "Creating or joining a synced family space typically requires a working iCloud account and related system permissions. Without iCloud, many local features may still work on one device, but sharing and cross-device sync may not.",
+            "Local features remain available without an account. Cross-platform sync can use Apple, Google, or Email Magic Link and a 6-character invite code. Until a space is activated on Supabase, Apple sharing may still require iCloud. Without a network, changes stay on the device.",
           ],
         ],
       },

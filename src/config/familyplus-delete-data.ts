@@ -38,9 +38,9 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
     eyebrow: "Family Plus",
     title: "Eliminazione dati",
     lead:
-      "Family Plus non ha un account email/password gestito dallo sviluppatore. Questa pagina spiega cosa puoi rimuovere sul dispositivo, cosa resta in iCloud/CloudKit e come lasciare uno spazio famiglia.",
+      "Family Plus non usa una password gestita da noi. Questa pagina spiega «Elimina account e tutti i dati»: dall’app, dopo una doppia conferma, puoi cancellare i dati locali e, se hai un account Supabase, anche l’account e i relativi dati cloud. Puoi anche scrivere al supporto.",
     updatedLabel: "Ultimo aggiornamento",
-    updatedDisplay: "11 ottobre 2026",
+    updatedDisplay: "26 dicembre 2026",
     updatedISO: FAMILYPLUS_DELETE_DATA_UPDATED_ISO,
     tocLabel: "Indice",
     languageLabel: "Lingua",
@@ -52,21 +52,23 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
     breadcrumbCurrent: "Eliminazione dati Family Plus",
     metaTitle: "Family Plus — Eliminazione dati",
     metaDescription:
-      "Come rimuovere i dati di Family Plus: dati locali, lasciare uno spazio famiglia, limiti di iCloud/CloudKit e disinstallazione.",
+      "Come eliminare da Family Plus i dati locali e l’eventuale account Supabase con i relativi dati cloud, direttamente dall’app o tramite il supporto.",
     contactEmail,
     summaryTitle: "In sintesi",
     summaryBody:
-      "Non esiste «Elimina account Family Plus» perché non c’è un account Family Plus con password. Puoi eliminare dati locali disinstallando l’app, e un partecipante può lasciare lo spazio famiglia (pulizia locale dopo esito positivo). I contenuti già sincronizzati in iCloud restano sotto il controllo di Apple e degli altri partecipanti.",
+      "In Centro di controllo, e nella sezione account di La Famiglia, «Elimina account e tutti i dati» cancella i dati locali e, se sei connesso, l’account Supabase e i dati cloud collegati. La stessa richiesta si può fare al supporto. Se eri l’unico owner, viene rimosso anche lo spazio famiglia condiviso.",
     sections: [
       {
         id: "nessun-account",
-        heading: "1. Nessun account Family Plus convenzionale",
+        heading: "1. Account opzionale e dati locali",
         paragraphs: [
           [
-            "Family Plus non richiede email/password, Sign in with Apple né un backend gestito da Fernando Piras per l’identità. La collaborazione famigliare passa dall’account iCloud del dispositivo e dalla condivisione CloudKit (CKShare).",
+            "L’uso quotidiano non richiede un account. La sincronizzazione cross-platform, se la attivi, usa un accesso opzionale con Sign in with Apple, Google o Email Magic Link tramite Supabase. Non creiamo una password Family Plus.",
           ],
           [
-            "Per questo non offriamo un pulsante «Elimina account» lato sviluppatore: non esiste un profilo Family Plus sul nostro server da cancellare.",
+            "In Altro → Centro di controllo, e nella sezione account di La Famiglia, «Elimina account e tutti i dati» richiede una doppia conferma. Senza account, elimina i dati locali SwiftData di questo dispositivo. Con una sessione attiva, elimina anche l’account Supabase, la partecipazione allo spazio, i record privati di Bilancio e, se eri l’unico owner, lo spazio famiglia e i record condivisi. Puoi chiedere la stessa eliminazione scrivendo a ",
+            { href: `mailto:${contactEmail}`, label: contactEmail },
+            ".",
           ],
         ],
       },
@@ -167,10 +169,10 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "9. Passi consigliati",
         bullets: [
           [
-            "Partecipante: Altro → La Famiglia → lascia lo spazio (se disponibile), poi eventualmente disinstalla.",
+            "Tutti: Altro → Centro di controllo → «Elimina account e tutti i dati», con doppia conferma. Lo stesso pulsante è nella sezione account di La Famiglia.",
           ],
           [
-            "Organizzatore: gestisci o revoca la share con i controlli Apple; rimuovi l’app dai dispositivi non più usati.",
+            "In alternativa, scrivi al supporto. Se usi ancora una share iCloud, gestiscila anche con i controlli Apple.",
           ],
           [
             "Tutti: Impostazioni iOS → Family Plus (o Notifiche) per revocare permessi; gestisci limiti pubblicitari in Privacy e sicurezza.",
@@ -210,9 +212,9 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
     eyebrow: "Family Plus",
     title: "Data deletion",
     lead:
-      "Family Plus has no developer-hosted email/password account. This page explains what you can remove on device, what may remain in iCloud/CloudKit, and how leaving a family space works.",
+      "Family Plus does not use a password we manage. This page explains “Delete account and all data”: in the app, after a double confirmation, you can erase local data and, if you have a Supabase account, that account and its cloud data. You can also contact support.",
     updatedLabel: "Last updated",
-    updatedDisplay: "October 11, 2026",
+    updatedDisplay: "December 26, 2026",
     updatedISO: FAMILYPLUS_DELETE_DATA_UPDATED_ISO,
     tocLabel: "Contents",
     languageLabel: "Language",
@@ -224,21 +226,23 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
     breadcrumbCurrent: "Family Plus data deletion",
     metaTitle: "Family Plus — Data deletion",
     metaDescription:
-      "How to remove Family Plus data: local storage, leaving a family space, iCloud/CloudKit limits, and uninstall.",
+      "How to delete Family Plus local data and any Supabase account with its cloud data, in the app or by contacting support.",
     contactEmail,
     summaryTitle: "At a glance",
     summaryBody:
-      "There is no “Delete Family Plus account” action because there is no Family Plus password account. Uninstall clears local app data. A participant can leave the family space (local purge after a successful CloudKit leave). Synced iCloud content remains under Apple’s and other participants’ control.",
+      "In Control Center, and in the account section of The Family, “Delete account and all data” erases local data and, if you are signed in, the Supabase account and linked cloud data. You can make the same request to support. If you were the only owner, the shared family space is removed too.",
     sections: [
       {
         id: "no-account",
-        heading: "1. No conventional Family Plus account",
+        heading: "1. Optional account and local data",
         paragraphs: [
           [
-            "Family Plus does not use email/password, Sign in with Apple, or a developer-hosted identity backend. Family collaboration uses the device iCloud account and CloudKit sharing (CKShare).",
+            "Daily use does not require an account. Cross-platform sync, if you turn it on, uses optional Sign in with Apple, Google, or Email Magic Link through Supabase. We do not create a Family Plus password.",
           ],
           [
-            "We therefore do not offer a developer-side “Delete account” button: there is no Family Plus profile on our servers to erase.",
+            "In More → Control Center, and in the account section of The Family, “Delete account and all data” asks for a double confirmation. Without an account, it deletes this device’s local SwiftData. With an active session, it also deletes the Supabase account, family membership, private Budget records and, if you were the only owner, the family space and shared records. You can request the same deletion by writing to ",
+            { href: `mailto:${contactEmail}`, label: contactEmail },
+            ".",
           ],
         ],
       },
@@ -339,10 +343,10 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "9. Suggested steps",
         bullets: [
           [
-            "Participant: More → The Family → leave the space (when available), then uninstall if desired.",
+            "Everyone: More → Control Center → “Delete account and all data”, with a double confirmation. The same button is in the account section of The Family.",
           ],
           [
-            "Organizer: manage or revoke the share with Apple controls; remove the app from unused devices.",
+            "Alternatively, contact support. If you still use an iCloud share, also manage it with Apple controls.",
           ],
           [
             "Everyone: iOS Settings → Family Plus (or Notifications) to revoke permissions; manage ad/tracking limits under Privacy & Security.",
