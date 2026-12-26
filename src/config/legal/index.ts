@@ -141,7 +141,7 @@ export const legalApps: readonly LegalApp[] = [
         hubLabel: "Termini di utilizzo",
         metaTitle: "Family Plus — Terms of Use",
         metaDescription:
-          "Termini di utilizzo di Family Plus: app gratuita con pubblicità, iCloud, spazi famiglia, contenuti utente e responsabilità.",
+          "Termini di utilizzo di Family Plus: app gratuita con pubblicità, sync Supabase opzionale, codice invito a 6 caratteri, contenuti utente e responsabilità.",
         updatedISO: FAMILYPLUS_TERMS_UPDATED_ISO,
         updatedDisplay: "26 dicembre 2026",
         sections: [],
@@ -155,7 +155,7 @@ export const legalApps: readonly LegalApp[] = [
         hubLabel: "Supporto",
         metaTitle: "Family Plus — Support",
         metaDescription:
-          "Supporto ufficiale Family Plus: famiglia iCloud, sync, moduli organizer, promemoria, lingua e privacy pubblicitaria.",
+          "Supporto ufficiale Family Plus: spazio famiglia, codice invito a 6 caratteri, sync Supabase, moduli organizer, promemoria, lingua e privacy pubblicitaria.",
         updatedISO: FAMILYPLUS_SUPPORT_UPDATED_ISO,
         updatedDisplay: "26 dicembre 2026",
         sections: [],

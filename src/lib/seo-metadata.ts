@@ -456,16 +456,28 @@ export function createCieloStoriePrivacyMetadata(options: {
   });
 }
 
-function familyPlusTitleAbsolute(kind: CieloStorieLegalDocKind): string {
+function familyPlusTitleAbsolute(
+  kind: CieloStorieLegalDocKind,
+  locale: "it_IT" | "en_US",
+): string {
+  const italian = locale === "it_IT";
   switch (kind) {
     case "privacy":
-      return "Family Plus — Privacy Policy | Fernando Piras";
+      return italian
+        ? "Family Plus — Informativa sulla privacy | Fernando Piras"
+        : "Family Plus — Privacy Policy | Fernando Piras";
     case "terms":
-      return "Family Plus — Terms of Use | Fernando Piras";
+      return italian
+        ? "Family Plus — Termini di utilizzo | Fernando Piras"
+        : "Family Plus — Terms of Use | Fernando Piras";
     case "support":
-      return "Family Plus — Support | Fernando Piras";
+      return italian
+        ? "Family Plus — Supporto | Fernando Piras"
+        : "Family Plus — Support | Fernando Piras";
     case "delete-data":
-      return "Family Plus — Data deletion | Fernando Piras";
+      return italian
+        ? "Family Plus — Eliminazione dati | Fernando Piras"
+        : "Family Plus — Data deletion | Fernando Piras";
   }
 }
 
@@ -508,7 +520,7 @@ export function createFamilyPlusBilingualMetadata(options: {
   const { name } = siteConfig;
   const url = `${siteUrl}${options.path}`;
   const { italianUrl, englishUrl } = familyPlusLanguagePaths(options.kind);
-  const titleAbsolute = familyPlusTitleAbsolute(options.kind);
+  const titleAbsolute = familyPlusTitleAbsolute(options.kind, options.locale);
   const ogImage = buildOgImage(siteUrl);
   const twitterImage = buildTwitterImage(siteUrl);
 

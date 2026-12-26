@@ -63,7 +63,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
     breadcrumbCurrent: "Termini Family Plus",
     metaTitle: "Family Plus — Terms of Use",
     metaDescription:
-      "Termini di utilizzo di Family Plus: app gratuita con pubblicità, iCloud, spazi famiglia, contenuti utente e responsabilità.",
+      "Termini di utilizzo di Family Plus: app gratuita con pubblicità, sync Supabase opzionale, codice invito a 6 caratteri, contenuti utente e responsabilità.",
     contactEmail,
     summaryTitle: "In sintesi",
     summaryBody:
@@ -117,7 +117,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "5. Condivisione famiglia",
         paragraphs: [
           [
-            "La condivisione usa meccanismi Apple (incluso CKShare). Inviti, accettazione, ruoli e revoche dipendono da Apple e dallo stato della share. Non controlliamo Messaggi, Mail o altri canali usati per consegnare l’invito.",
+            "La condivisione usa un codice invito a 6 caratteri dopo un accesso opzionale con Apple, Google o Email Magic Link. I ruoli owner, editor e viewer regolano chi può modificare i contenuti su Supabase. Gli spazi Apple precedenti possono ancora usare iCloud/CloudKit e CKShare come compatibilità legacy. Non controlliamo Messaggi, Mail o altri canali usati per consegnare il codice.",
           ],
         ],
       },
@@ -126,7 +126,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "6. Contenuti creati dagli utenti",
         paragraphs: [
           [
-            "Restano tuoi (o dei rispettivi autori) i contenuti che inserisci, inclusi i dati di Bilancio. Concedi a Family Plus la licenza tecnica necessaria per salvarli, mostrarli e sincronizzarli sul tuo dispositivo e, se applicabile, tramite CloudKit verso i partecipanti autorizzati.",
+            "Restano tuoi (o dei rispettivi autori) i contenuti che inserisci, inclusi i dati di Bilancio. Concedi a Family Plus la licenza tecnica necessaria per salvarli, mostrarli e sincronizzarli sul tuo dispositivo e, se applicabile, tramite Supabase verso i partecipanti autorizzati. Gli spazi Apple legacy possono ancora usare CloudKit.",
           ],
           [
             "Sei responsabile dell’accuratezza delle informazioni finanziarie che inserisci in Bilancio. Family Plus non verifica saldi bancari esterni né fornisce garanzie su completezza o correttezza contabile.",
@@ -138,7 +138,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "7. Responsabilità sui contenuti condivisi",
         paragraphs: [
           [
-            "Sei responsabile di ciò che condividi con la famiglia e di verificare che i partecipanti siano appropriati. Non usare Family Plus per contenuti illegali, abusivi o che violino diritti di terzi. Se condividi dati Bilancio nello spazio famiglia, i partecipanti autorizzati possono vederli secondo i permessi della share e della visibilità impostata.",
+            "Sei responsabile di ciò che condividi con la famiglia e di verificare che i partecipanti siano appropriati. Non usare Family Plus per contenuti illegali, abusivi o che violino diritti di terzi. Se condividi dati Bilancio nello spazio famiglia, i partecipanti autorizzati possono vederli secondo il ruolo e la visibilità impostata.",
           ],
         ],
       },
@@ -147,7 +147,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "8. Documenti e allegati",
         paragraphs: [
           [
-            "I documenti e gli allegati (inclusi allegati/ricevute in Bilancio e documenti in Memoria) sono sotto la tua responsabilità. Conserva copie importanti anche fuori dall’app. Non garantiamo recupero illimitato dopo cancellazioni, leave dalla famiglia o problemi iCloud.",
+            "I documenti e gli allegati (inclusi allegati/ricevute in Bilancio e documenti in Memoria) sono sotto la tua responsabilità. Conserva copie importanti anche fuori dall’app. Non garantiamo recupero illimitato dopo cancellazioni, uscita dallo spazio famiglia, problemi di rete o, per gli spazi Apple legacy, problemi iCloud.",
           ],
         ],
       },
@@ -156,7 +156,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "9. Notifiche e promemoria",
         paragraphs: [
           [
-            "I promemoria dipendono dai permessi di sistema, dalle impostazioni in-app (incluso il programma dei promemoria sul dispositivo corrente) e dallo stato del dispositivo. Le preferenze del programma sono locali a questo iPhone e non vengono sincronizzate con CloudKit. Non sono un servizio di allarme medico o di emergenza.",
+            "I promemoria dipendono dai permessi di sistema, dalle impostazioni in-app (incluso il programma dei promemoria sul dispositivo corrente) e dallo stato del dispositivo. Le preferenze del programma sono locali a questo iPhone e non vengono sincronizzate con Supabase né con CloudKit. Non sono un servizio di allarme medico o di emergenza.",
           ],
         ],
       },
@@ -179,7 +179,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "11. Servizi di terze parti",
         paragraphs: [
           [
-            "L’app dipende da servizi Apple e Google. Interruzioni, limiti o modifiche di quei servizi possono influire su Family Plus senza che ciò costituisca inadempimento autonomo oltre a quanto previsto dalla legge.",
+            "L’app dipende da servizi Apple, Google e, quando la sincronizzazione è attiva, Supabase. Interruzioni, limiti o modifiche di quei servizi possono influire su Family Plus senza che ciò costituisca inadempimento autonomo oltre a quanto previsto dalla legge.",
           ],
         ],
       },
@@ -197,7 +197,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "13. Nessuna garanzia di sincronizzazione ininterrotta",
         paragraphs: [
           [
-            "La sync CloudKit è eventuale e dipende da rete, iCloud, quote, permessi e stato della share. Ritardi, conflitti o mancata consegna possono verificarsi. Non usare Family Plus come unico archivio di informazioni critiche senza backup.",
+            "La sync Supabase è eventuale e dipende da rete, account, permessi e stato dello spazio. Gli spazi Apple legacy possono ancora dipendere da iCloud e dalla share CloudKit. Ritardi, conflitti o mancata consegna possono verificarsi. Non usare Family Plus come unico archivio di informazioni critiche senza backup.",
           ],
         ],
       },
@@ -206,7 +206,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "14. Backup e informazioni importanti",
         paragraphs: [
           [
-            "È tua responsabilità esportare o conservare altrove documenti e informazioni essenziali. La disinstallazione dell’app o la perdita dell’accesso iCloud possono comportare perdita di dati locali.",
+            "È tua responsabilità esportare o conservare altrove documenti e informazioni essenziali. La disinstallazione dell’app, la perdita dell’account di accesso o, per gli spazi Apple legacy, dell’accesso iCloud possono comportare perdita di dati locali.",
           ],
         ],
       },
@@ -253,7 +253,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "19. Limitazione di responsabilità",
         paragraphs: [
           [
-            "Nella misura massima consentita dalla legge, Fernando Piras non è responsabile per danni indiretti, perdita di dati non salvati altrove, interruzioni di iCloud/AdMob/rete, o uso improprio dell’app. Restano salvi i diritti che non possono essere esclusi per legge.",
+            "Nella misura massima consentita dalla legge, Fernando Piras non è responsabile per danni indiretti, perdita di dati non salvati altrove, interruzioni di Supabase/AdMob/rete o, per gli spazi Apple legacy, di iCloud, o uso improprio dell’app. Restano salvi i diritti che non possono essere esclusi per legge.",
           ],
         ],
       },
@@ -335,7 +335,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
     breadcrumbCurrent: "Family Plus Terms",
     metaTitle: "Family Plus — Terms of Use",
     metaDescription:
-      "Family Plus Terms of Use: free app with advertising, iCloud, family spaces, user content, and responsibilities.",
+      "Family Plus Terms of Use: free app with advertising, optional Supabase sync, 6-character invite code, user content, and responsibilities.",
     contactEmail,
     summaryTitle: "In short",
     summaryBody:
@@ -389,7 +389,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "5. Family sharing",
         paragraphs: [
           [
-            "Sharing uses Apple mechanisms (including CKShare). Invites, acceptance, roles, and revocation depend on Apple and share state. We do not control Messages, Mail, or other channels used to deliver invites.",
+            "Sharing uses a 6-character invite code after optional sign-in with Apple, Google, or Email Magic Link. Owner, editor, and viewer roles control who can edit content on Supabase. Earlier Apple spaces may still use iCloud/CloudKit and CKShare as legacy compatibility. We do not control Messages, Mail, or other channels used to deliver the code.",
           ],
         ],
       },
@@ -398,7 +398,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "6. User-created content",
         paragraphs: [
           [
-            "Content you enter remains yours (or the respective authors’), including Budget data. You grant Family Plus the technical license needed to store, display, and sync it on your device and, where applicable, through CloudKit to authorized participants.",
+            "Content you enter remains yours (or the respective authors’), including Budget data. You grant Family Plus the technical license needed to store, display, and sync it on your device and, where applicable, through Supabase to authorized participants. Legacy Apple spaces may still use CloudKit.",
           ],
           [
             "You are responsible for the accuracy of financial information you enter in Budget. Family Plus does not verify external bank balances and does not guarantee accounting completeness or correctness.",
@@ -410,7 +410,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "7. Responsibility for shared content",
         paragraphs: [
           [
-            "You are responsible for what you share with the family and for ensuring participants are appropriate. Do not use Family Plus for unlawful or abusive content or content that infringes others’ rights. If you share Budget data in the family space, authorized participants may see it according to share permissions and the visibility you set.",
+            "You are responsible for what you share with the family and for ensuring participants are appropriate. Do not use Family Plus for unlawful or abusive content or content that infringes others’ rights. If you share Budget data in the family space, authorized participants may see it according to their role and the visibility you set.",
           ],
         ],
       },
@@ -419,7 +419,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "8. Documents and attachments",
         paragraphs: [
           [
-            "Documents and attachments (including Budget attachments/receipts and Family Memory documents) are your responsibility. Keep important copies outside the app. We do not guarantee unlimited recovery after deletions, leaving a family, or iCloud issues.",
+            "Documents and attachments (including Budget attachments/receipts and Family Memory documents) are your responsibility. Keep important copies outside the app. We do not guarantee unlimited recovery after deletions, leaving a family space, network issues, or, for legacy Apple spaces, iCloud issues.",
           ],
         ],
       },
@@ -428,7 +428,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "9. Notifications and reminders",
         paragraphs: [
           [
-            "Reminders depend on system permission, in-app settings (including the reminder schedule on the current device), and device state. Schedule preferences are local to this iPhone and are not synced with CloudKit. They are not a medical or emergency alert service.",
+            "Reminders depend on system permission, in-app settings (including the reminder schedule on the current device), and device state. Schedule preferences are local to this iPhone and are not synced with Supabase or CloudKit. They are not a medical or emergency alert service.",
           ],
         ],
       },
@@ -451,7 +451,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "11. Third-party services",
         paragraphs: [
           [
-            "The app depends on Apple and Google services. Outages, limits, or changes by those providers may affect Family Plus without creating liability beyond applicable law.",
+            "The app depends on Apple, Google, and, when sync is on, Supabase services. Outages, limits, or changes by those providers may affect Family Plus without creating liability beyond applicable law.",
           ],
         ],
       },
@@ -469,7 +469,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "13. No guarantee of uninterrupted sync",
         paragraphs: [
           [
-            "CloudKit sync is eventual and depends on network, iCloud, quotas, permissions, and share state. Delays, conflicts, or missed delivery can occur. Do not rely on Family Plus as the only store of critical information without backups.",
+            "Supabase sync is eventual and depends on network, account, permissions, and space state. Legacy Apple spaces may still depend on iCloud and the CloudKit share. Delays, conflicts, or missed delivery can occur. Do not rely on Family Plus as the only store of critical information without backups.",
           ],
         ],
       },
@@ -478,7 +478,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "14. Backups and important information",
         paragraphs: [
           [
-            "You are responsible for exporting or storing essential documents elsewhere. Uninstalling the app or losing iCloud access may cause loss of local data.",
+            "You are responsible for exporting or storing essential documents elsewhere. Uninstalling the app, losing the signed-in account, or, for legacy Apple spaces, losing iCloud access may cause loss of local data.",
           ],
         ],
       },
@@ -525,7 +525,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "19. Limitation of liability",
         paragraphs: [
           [
-            "To the maximum extent permitted by law, Fernando Piras is not liable for indirect damages, data loss not backed up elsewhere, iCloud/AdMob/network interruptions, or misuse of the app. Rights that cannot be excluded by law remain unaffected.",
+            "To the maximum extent permitted by law, Fernando Piras is not liable for indirect damages, data loss not backed up elsewhere, Supabase/AdMob/network interruptions or, for legacy Apple spaces, iCloud interruptions, or misuse of the app. Rights that cannot be excluded by law remain unaffected.",
           ],
         ],
       },

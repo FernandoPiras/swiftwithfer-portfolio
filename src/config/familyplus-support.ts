@@ -38,7 +38,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
     eyebrow: "Family Plus",
     title: "Supporto",
     lead:
-      "Aiuto per Family Plus su iPhone (iOS): La Famiglia, iCloud, sincronizzazione, Casa, Spesa, Calendario, Attività, Tavola, Memoria, Bilancio, ricorrenze, promemoria e programma notifiche, lingua e scelte pubblicitarie.",
+      "Aiuto per Family Plus su iPhone (iOS): La Famiglia, codice invito a 6 caratteri, sincronizzazione Supabase, Casa, Spesa, Calendario, Attività, Tavola, Memoria, Bilancio, ricorrenze, promemoria e programma notifiche, lingua e scelte pubblicitarie.",
     updatedLabel: "Ultimo aggiornamento",
     updatedDisplay: "26 dicembre 2026",
     updatedISO: FAMILYPLUS_SUPPORT_UPDATED_ISO,
@@ -52,7 +52,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
     breadcrumbCurrent: "Supporto Family Plus",
     metaTitle: "Family Plus — Support",
     metaDescription:
-      "Supporto ufficiale Family Plus: famiglia iCloud, sincronizzazione, moduli organizer, promemoria, lingua e privacy pubblicitaria.",
+      "Supporto ufficiale Family Plus: spazio famiglia, codice invito a 6 caratteri, sync Supabase, moduli organizer, promemoria, lingua e privacy pubblicitaria.",
     contactEmail,
     summaryTitle: "Prima di scrivere",
     summaryBody:
@@ -95,7 +95,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
             "Dopo l’onboarding (se mostrato), usa le schede Casa, Calendario, Spesa, Attività e Altro. In Altro trovi La Famiglia, Io, Centro di controllo, Tavola, Compleanni e ricorrenze, Memoria e Bilancio. Promemoria, lingua e scelte privacy sono in Altro → Centro di controllo.",
           ],
           [
-            "Per collaborare con altre persone crea o unisciti a La Famiglia da Altro → La Famiglia. Serve tipicamente iCloud. Bilancio lavora nello spazio famiglia attivo: crea un conto per iniziare, poi registra le operazioni.",
+            "Per collaborare con altre persone crea o unisciti a La Famiglia da Altro → La Famiglia, con un accesso opzionale e un codice invito a 6 caratteri. Gli spazi Apple precedenti possono ancora richiedere iCloud. Bilancio lavora nello spazio famiglia attivo: crea un conto per iniziare, poi registra le operazioni.",
           ],
         ],
       },
@@ -104,22 +104,22 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "La Famiglia e inviti",
         paragraphs: [
           [
-            "L’organizzatore crea lo spazio e prepara la condivisione Apple (CKShare). L’invito passa dai canali Apple (ad esempio Messaggi o Mail). I partecipanti accettano con l’account iCloud corretto.",
+            "L’owner crea lo spazio e condivide il codice invito a 6 caratteri. I partecipanti si uniscono dopo un accesso opzionale con Apple, Google o Email Magic Link. Gli spazi Apple precedenti possono ancora usare la condivisione iCloud/CKShare.",
           ],
           [
-            "Ruoli e permessi di modifica dipendono dalla share. Se non puoi modificare, potresti essere in sola lettura o la share potrebbe essere limitata/revocata.",
+            "I ruoli owner, editor e viewer regolano chi può modificare. Se non puoi modificare, potresti essere viewer, oppure lo spazio potrebbe essere limitato o lasciato.",
           ],
         ],
       },
       {
         id: "icloud",
-        heading: "iCloud e sincronizzazione",
+        heading: "Sincronizzazione",
         paragraphs: [
           [
-            "Family Plus è local-first: le modifiche sul dispositivo vengono salvate subito; la sync CloudKit è eventuale e richiede rete e iCloud disponibili.",
+            "Family Plus è local-first: le modifiche sul dispositivo vengono salvate subito; la sync Supabase è eventuale e richiede rete e un account collegato. Gli spazi Apple precedenti possono ancora usare CloudKit.",
           ],
           [
-            "Se iCloud non è raggiungibile vedrai messaggi di stato nell’app. L’app resta utilizzabile in locale quanto possibile; la condivisione può restare in attesa.",
+            "Se la rete o l’account non sono disponibili vedrai messaggi di stato nell’app. L’app resta utilizzabile in locale quanto possibile; la condivisione può restare in attesa.",
           ],
         ],
       },
@@ -137,7 +137,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "Promemoria",
         paragraphs: [
           [
-            "In Altro → Centro di controllo apri le notifiche di questo dispositivo per attivare i promemoria, le categorie e il programma (anticipo per eventi/attività con orario; orario per eventi senza orario, ricorrenze e scadenze documenti). Servono i permessi di notifica di sistema. Queste preferenze restano locali su questo iPhone: non sincronizzano con CloudKit e non sono condivise con la famiglia. I promemoria non sono annunci.",
+            "In Altro → Centro di controllo apri le notifiche di questo dispositivo per attivare i promemoria, le categorie e il programma (anticipo per eventi/attività con orario; orario per eventi senza orario, ricorrenze e scadenze documenti). Servono i permessi di notifica di sistema. Queste preferenze restano locali su questo iPhone: non sincronizzano con Supabase né con CloudKit e non sono condivise con la famiglia. I promemoria non sono annunci.",
           ],
         ],
       },
@@ -169,7 +169,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "FAQ — Perché non vedo la famiglia su un altro dispositivo?",
         paragraphs: [
           [
-            "Verifica di essere sullo stesso spazio famiglia, con iCloud attivo sullo stesso Apple ID (o come partecipante accettato), rete disponibile e sync non in errore. Dopo un invito appena accettato può servire un breve tempo di sync.",
+            "Verifica di essere sullo stesso spazio famiglia, con lo stesso codice invito a 6 caratteri, account collegato, rete disponibile e sync non in errore. Per uno spazio Apple legacy controlla anche iCloud. Dopo un invito appena accettato può servire un breve tempo di sync.",
           ],
         ],
       },
@@ -178,7 +178,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "FAQ — Come invito un familiare?",
         paragraphs: [
           [
-            "Da Altro apri Famiglia e usa il flusso di condivisione Apple dell’app (CKShare). Completa l’invito dal foglio di sistema e fai accettare l’invito sul dispositivo del partecipante.",
+            "Da Altro apri La Famiglia, crea lo spazio e condividi il codice invito a 6 caratteri. Il familiare lo inserisce sul proprio dispositivo dopo l’accesso. Per uno spazio Apple legacy resta disponibile il flusso CKShare.",
           ],
         ],
       },
@@ -187,7 +187,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "FAQ — Perché non posso modificare?",
         paragraphs: [
           [
-            "Potresti essere partecipante in sola lettura, la share potrebbe essere revocata, oppure iCloud/account non risultano disponibili. Controlla il ruolo in Famiglia e i messaggi di stato in alto.",
+            "Potresti essere viewer, lo spazio potrebbe essere stato lasciato, oppure rete/account non risultano disponibili. Controlla il ruolo in La Famiglia e i messaggi di stato in alto.",
           ],
         ],
       },
@@ -196,7 +196,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "FAQ — Cosa succede se lascio la famiglia?",
         paragraphs: [
           [
-            "Lasciare uno spazio condiviso rimuove l’accesso a quel contenuto condiviso sul tuo account secondo le regole della share. I dati sugli altri dispositivi dei partecipanti non vengono “cancellati da remoto” da te in automatico oltre a quanto previsto da Apple/CloudKit. Guida completa: ",
+            "Lasciare uno spazio condiviso rimuove la tua partecipazione. I dati sugli altri dispositivi dei partecipanti non vengono cancellati da remoto. Per uno spazio Apple legacy restano valide anche le regole CloudKit. Guida completa: ",
             { href: FAMILYPLUS_DELETE_DATA_PATH, label: "Eliminazione dati" },
             ".",
           ],
@@ -242,7 +242,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
       },
       {
         id: "faq-account",
-        heading: "FAQ — Serve un account Family Plus? Serve iCloud?",
+        heading: "FAQ — Serve un account Family Plus? Serve un codice invito?",
         paragraphs: [
           [
             "Non c’è una password Family Plus. L’app funziona in locale senza account. Per la sincronizzazione cross-platform puoi accedere con Apple, Google o Email Magic Link e usare un codice invito a 6 caratteri. Il ruolo viewer può vedere i contenuti condivisi, incluso Bilancio, senza modificarli.",
@@ -271,7 +271,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
     eyebrow: "Family Plus",
     title: "Support",
     lead:
-      "Help for Family Plus on iPhone (iOS): The Family, iCloud, sync, Family Home, Shopping, Calendar, Tasks, Family Table, Family Memory, Budget, occasions, reminders and notification schedule, language, and advertising privacy choices.",
+      "Help for Family Plus on iPhone (iOS): The Family, 6-character invite code, Supabase sync, Family Home, Shopping, Calendar, Tasks, Family Table, Family Memory, Budget, occasions, reminders and notification schedule, language, and advertising privacy choices.",
     updatedLabel: "Last updated",
     updatedDisplay: "December 26, 2026",
     updatedISO: FAMILYPLUS_SUPPORT_UPDATED_ISO,
@@ -285,7 +285,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
     breadcrumbCurrent: "Family Plus Support",
     metaTitle: "Family Plus — Support",
     metaDescription:
-      "Official Family Plus support: iCloud family spaces, sync, organizer modules, reminders, language, and advertising privacy.",
+      "Official Family Plus support: family spaces, 6-character invite code, Supabase sync, organizer modules, reminders, language, and advertising privacy.",
     contactEmail,
     summaryTitle: "Before you write",
     summaryBody:
@@ -331,7 +331,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
             "After onboarding (when shown), use Family Home, Calendar, Shopping, Tasks, and More. Under More you will find The Family, Me, Control Center, Family Table, Birthdays & occasions, Family Memory, and Budget. Reminders, language, and privacy choices are under More → Control Center.",
           ],
           [
-            "To collaborate, create or join The Family from More → The Family. iCloud is typically required. Budget works in the active family space: create an account to start, then log transactions.",
+            "To collaborate, create or join The Family from More → The Family with optional sign-in and a 6-character invite code. Earlier Apple spaces may still require iCloud. Budget works in the active family space: create an account to start, then log transactions.",
           ],
         ],
       },
@@ -340,22 +340,22 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "The Family and invites",
         paragraphs: [
           [
-            "The organizer creates the space and starts Apple sharing (CKShare). The invite is delivered through Apple channels (for example Messages or Mail). Participants must accept with the correct iCloud account.",
+            "The owner creates the space and shares the 6-character invite code. Participants join after optional sign-in with Apple, Google, or Email Magic Link. Earlier Apple spaces may still use iCloud/CKShare.",
           ],
           [
-            "Roles and edit permissions depend on the share. If you cannot edit, you may be read-only or the share may be limited/revoked.",
+            "Owner, editor, and viewer roles control who can edit. If you cannot edit, you may be a viewer, or the space may be limited or left.",
           ],
         ],
       },
       {
         id: "icloud",
-        heading: "iCloud and synchronization",
+        heading: "Synchronization",
         paragraphs: [
           [
-            "Family Plus is local-first: on-device changes save immediately; CloudKit sync is eventual and needs network plus available iCloud.",
+            "Family Plus is local-first: on-device changes save immediately; Supabase sync is eventual and needs network plus a signed-in account. Earlier Apple spaces may still use CloudKit.",
           ],
           [
-            "If iCloud is unavailable you will see status messages. The app remains usable locally where possible; sharing may wait.",
+            "If the network or account is unavailable you will see status messages. The app remains usable locally where possible; sharing may wait.",
           ],
         ],
       },
@@ -373,7 +373,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "Reminders",
         paragraphs: [
           [
-            "Under More → Control Center, open what this device remembers to enable reminders, categories, and the schedule (lead time for timed events/tasks; clock times for untimed events, occasions, and document expiry). System notification permission is required. These preferences stay local on this iPhone: they do not sync with CloudKit and are not shared with the family. Reminders are not ads.",
+            "Under More → Control Center, open what this device remembers to enable reminders, categories, and the schedule (lead time for timed events/tasks; clock times for untimed events, occasions, and document expiry). System notification permission is required. These preferences stay local on this iPhone: they do not sync with Supabase or CloudKit and are not shared with the family. Reminders are not ads.",
           ],
         ],
       },
@@ -405,7 +405,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "FAQ — Why isn’t my family on another device?",
         paragraphs: [
           [
-            "Confirm you are in the same family space, with iCloud enabled for the same Apple ID (or as an accepted participant), network available, and no sync fault. After accepting an invite, sync can take a short time.",
+            "Confirm you are in the same family space, with the same 6-character invite code, a signed-in account, network available, and no sync fault. For a legacy Apple space, also check iCloud. After joining, sync can take a short time.",
           ],
         ],
       },
@@ -414,7 +414,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "FAQ — How do I invite someone?",
         paragraphs: [
           [
-            "From More open Family and use the app’s Apple sharing flow (CKShare). Complete the system sheet invite and have the participant accept on their device.",
+            "From More open The Family, create the space, and share the 6-character invite code. The other person enters it on their device after signing in. A legacy Apple space can still use the CKShare flow.",
           ],
         ],
       },
@@ -423,7 +423,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "FAQ — Why can’t I edit a shared family?",
         paragraphs: [
           [
-            "You may be a read-only participant, the share may be revoked, or iCloud/account may be unavailable. Check your role in Family and any status banners.",
+            "You may be a viewer, the space may have been left, or network/account may be unavailable. Check your role in The Family and any status banners.",
           ],
         ],
       },
@@ -432,7 +432,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "FAQ — What happens if I leave a shared family?",
         paragraphs: [
           [
-            "Leaving a shared space removes your access to that shared content under share rules. Data on other participants’ devices is not automatically wiped by you beyond Apple/CloudKit behavior. Full guide: ",
+            "Leaving a shared space removes your membership. Data on other participants’ devices is not wiped remotely. A legacy Apple space still follows CloudKit share rules. Full guide: ",
             { href: FAMILYPLUS_DELETE_DATA_EN_PATH, label: "Data deletion" },
             ".",
           ],
@@ -478,7 +478,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
       },
       {
         id: "faq-account",
-        heading: "FAQ — Do I need a Family Plus account? Do I need iCloud?",
+        heading: "FAQ — Do I need a Family Plus account? Do I need an invite code?",
         paragraphs: [
           [
             "There is no Family Plus password. The app works locally without an account. Cross-platform sync can use Apple, Google, or Email Magic Link and a 6-character invite code. A viewer can read shared content, including Budget, without editing it.",

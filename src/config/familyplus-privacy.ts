@@ -120,7 +120,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
             "Questa informativa riguarda l’app Family Plus per iPhone (iOS) e le pagine legali/supporto pubblicate su fernandopiras.com relative a Family Plus.",
           ],
           [
-            "Non regola i trattamenti autonomi di Apple (iCloud, CloudKit, App Store, notifiche di sistema) né quelli autonomi di Google (AdMob, UMP e infrastrutture pubblicitarie). Per quei trattamenti valgono le rispettive informative.",
+            "Non regola i trattamenti autonomi di Apple (App Store, notifiche di sistema e, per gli spazi legacy, iCloud/CloudKit), di Supabase (autenticazione, database e storage quando la sincronizzazione è attiva) né di Google (AdMob, UMP e infrastrutture pubblicitarie). Per quei trattamenti valgono le rispettive informative.",
           ],
         ],
       },
@@ -147,7 +147,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
             "Family Plus è progettata local-first: i dati di organizzazione vengono salvati sul dispositivo principalmente con SwiftData. Scrivere in locale ha priorità; la sincronizzazione cloud, quando attiva, è eventuale. Anche i dati di Bilancio vengono salvati in locale sul dispositivo; gli allegati Bilancio possono restare in file locali dell’app.",
           ],
           [
-            "Alcune preferenze restano solo sul dispositivo corrente e non sono sincronizzate come contenuti di famiglia via CloudKit: ad esempio lingua dell’app, stato di onboarding, contatori tecnici legati alla frequenza degli annunci a schermo intero, e le preferenze del programma dei promemoria (anticipo per eventi/attività con orario e orari per eventi senza orario, ricorrenze e scadenze documenti). Queste preferenze di notifica non sono condivise con gli altri membri della famiglia.",
+            "Alcune preferenze restano solo sul dispositivo corrente e non sono sincronizzate come contenuti di famiglia: ad esempio lingua dell’app, stato di onboarding, contatori tecnici legati alla frequenza degli annunci a schermo intero, e le preferenze del programma dei promemoria (anticipo per eventi/attività con orario e orari per eventi senza orario, ricorrenze e scadenze documenti). Queste preferenze di notifica non sono condivise con gli altri membri della famiglia.",
           ],
         ],
       },
@@ -173,13 +173,13 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
       },
       {
         id: "ckshare",
-        heading: "7. Condivisione famiglia (CKShare)",
+        heading: "7. Condivisione famiglia",
         paragraphs: [
           [
-            "Puoi creare uno spazio famiglia e invitare partecipanti tramite i meccanismi di condivisione di Apple (CKShare). Ruoli e permessi (es. organizzatore/partecipante, capacità di modifica) dipendono dalla configurazione della share e dallo stato della condivisione.",
+            "Puoi creare uno spazio famiglia e invitare partecipanti con un codice invito a 6 caratteri, dopo un accesso opzionale con Apple, Google o Email Magic Link. I ruoli owner, editor e viewer regolano chi può modificare i contenuti condivisi su Supabase.",
           ],
           [
-            "Se lasci uno spazio condiviso, revochi un invito o iCloud non è disponibile, l’accesso ai contenuti condivisi può cambiare o interrompersi. I dettagli operativi sono descritti anche nella pagina di ",
+            "Gli spazi Apple creati in precedenza possono ancora usare iCloud/CloudKit e CKShare come compatibilità legacy. Se lasci uno spazio condiviso, revochi un invito o la rete non è disponibile, l’accesso ai contenuti condivisi può cambiare o interrompersi. I dettagli operativi sono descritti anche nella pagina di ",
             { href: FAMILYPLUS_SUPPORT_PATH, label: "Supporto Family Plus" },
             ".",
           ],
@@ -190,7 +190,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "8. Documenti e allegati",
         paragraphs: [
           [
-            "Puoi archiviare documenti di famiglia e relativi allegati. Gli allegati possono essere conservati in locale e, dove previsto dal prodotto, sincronizzati tramite CloudKit.",
+            "Puoi archiviare documenti di famiglia e relativi allegati. Gli allegati possono essere conservati in locale e, quando la sincronizzazione è attiva, caricati nel bucket privato Supabase family-attachments. Gli spazi Apple legacy possono ancora usare CloudKit.",
           ],
           [
             "Resta tua responsabilità non caricare contenuti illegali e non condividere documenti sensibili con partecipanti non appropriati. I contenuti dei documenti non vengono usati da Family Plus per profilazione pubblicitaria.",
@@ -205,7 +205,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
             "Family Plus può usare le API di notifica locali di Apple per promemoria legati a eventi, attività, ricorrenze e scadenze documenti, secondo le preferenze che imposti nell’app e i permessi di sistema.",
           ],
           [
-            "Le notifiche di promemoria non sono notifiche pubblicitarie. Puoi gestire autorizzazione, categorie e programma dei promemoria da Altro → Centro di controllo (notifiche di questo dispositivo) e dalle Impostazioni iOS. Le preferenze del programma restano locali su questo iPhone: non vengono sincronizzate con CloudKit e non sono condivise con la famiglia.",
+            "Le notifiche di promemoria non sono notifiche pubblicitarie. Puoi gestire autorizzazione, categorie e programma dei promemoria da Altro → Centro di controllo (notifiche di questo dispositivo) e dalle Impostazioni iOS. Le preferenze del programma restano locali su questo iPhone: non vengono sincronizzate con Supabase né con CloudKit e non sono condivise con la famiglia.",
           ],
         ],
       },
@@ -239,7 +239,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
             ".",
           ],
           [
-            "I contenuti testuali di famiglia e le informazioni finanziarie che inserisci in Bilancio (nomi conti, importi, note, titoli di operazioni, documenti, ecc.) non vengono inviati a AdMob come payload pubblicitario. La pubblicità è infrastruttura di presentazione sul dispositivo, separata dai modelli di dominio/CloudKit.",
+            "I contenuti testuali di famiglia e le informazioni finanziarie che inserisci in Bilancio (nomi conti, importi, note, titoli di operazioni, documenti, ecc.) non vengono inviati a AdMob come payload pubblicitario. La pubblicità è infrastruttura di presentazione sul dispositivo, separata dai contenuti di famiglia e dalla sincronizzazione Supabase.",
           ],
         ],
       },
@@ -300,7 +300,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "16. Servizi di terze parti",
         paragraphs: [
           [
-            "Apple: App Store, iCloud/CloudKit, notifiche di sistema, framework di piattaforma. Google: Mobile Ads / AdMob e UMP. Non usiamo Firebase Analytics per Family Plus nella configurazione attuale descritta in questa informativa.",
+            "Apple: App Store, notifiche di sistema, framework di piattaforma e, per gli spazi Apple precedenti, iCloud/CloudKit. Supabase: autenticazione opzionale, database, Realtime e storage privato degli allegati. Google: Mobile Ads / AdMob e UMP. Non usiamo Firebase Analytics per Family Plus nella configurazione attuale descritta in questa informativa.",
           ],
         ],
       },
@@ -309,7 +309,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "17. Conservazione",
         paragraphs: [
           [
-            "I contenuti di famiglia restano sul dispositivo e, se sincronizzati, nell’infrastruttura iCloud/CloudKit associata agli account coinvolti, finché li mantieni o finché la share/iCloud lo consente.",
+            "I contenuti di famiglia restano sul dispositivo e, se sincronizzati, nel progetto Supabase dello spazio famiglia, finché li mantieni o finché elimini l’account e i dati. Gli spazi Apple legacy possono restare anche in iCloud/CloudKit finché la share lo consente.",
           ],
           [
             "I contatori locali legati alla frequenza annunci restano sul dispositivo. I log di diagnostica pubblicitaria in build di sviluppo non sono destinati alle build di produzione rumorose.",
@@ -344,7 +344,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "20. Sicurezza",
         paragraphs: [
           [
-            "Adottiamo misure ragionevoli a livello di prodotto (architettura local-first, separazione dei confini pubblicitari dai contenuti di famiglia, uso di framework Apple). Nessun sistema è immune da rischi. Proteggi il dispositivo e l’account iCloud.",
+            "Adottiamo misure ragionevoli a livello di prodotto (architettura local-first, separazione dei confini pubblicitari dai contenuti di famiglia, uso di framework Apple e policy RLS su Supabase). Nessun sistema è immune da rischi. Proteggi il dispositivo e gli account usati per l’accesso.",
           ],
         ],
       },
@@ -362,7 +362,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "22. Trattamenti internazionali",
         paragraphs: [
           [
-            "Apple e Google possono trattare informazioni su infrastrutture situate in diversi Paesi. L’uso di iCloud e AdMob implica il ricorso a tali infrastrutture secondo le condizioni dei rispettivi fornitori.",
+            "Apple, Google e Supabase possono trattare informazioni su infrastrutture situate in diversi Paesi. L’uso di AdMob, e di iCloud per gli spazi Apple legacy, implica il ricorso a tali infrastrutture secondo le condizioni dei rispettivi fornitori.",
           ],
         ],
       },
@@ -376,7 +376,7 @@ function italianDocument(contactEmail: string): CieloStorieLegalDocument {
             ".",
           ],
           [
-            "Per dati trattati autonomamente da Apple o Google, rivolgiti ai rispettivi canali. Puoi anche contattare l’autorità di controllo competente (in Italia, Garante per la protezione dei dati personali).",
+            "Per dati trattati autonomamente da Apple, Google o Supabase, rivolgiti ai rispettivi canali. Puoi anche contattare l’autorità di controllo competente (in Italia, Garante per la protezione dei dati personali).",
           ],
         ],
       },
@@ -489,7 +489,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
             "This policy covers the Family Plus iPhone (iOS) app and Family Plus legal/support pages on fernandopiras.com.",
           ],
           [
-            "It does not govern Apple’s own processing (iCloud, CloudKit, App Store, system notifications) or Google’s own processing (AdMob, UMP, advertising infrastructure). Those providers apply their own policies.",
+            "It does not govern Apple’s own processing (App Store, system notifications, and iCloud/CloudKit for legacy spaces), Supabase’s own processing (authentication, database, and storage when sync is on), or Google’s own processing (AdMob, UMP, advertising infrastructure). Those providers apply their own policies.",
           ],
         ],
       },
@@ -516,7 +516,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
             "Family Plus is local-first: organizer data is stored on device primarily with SwiftData. Local writes succeed first; cloud sync, when enabled, is eventual. Budget data is also stored locally on device; Budget attachments may remain as local app files.",
           ],
           [
-            "Some preferences remain only on the current device and are not synced as family content through CloudKit: for example app language, onboarding completion, minimal counters for interstitial frequency, and reminder-schedule preferences (lead time for timed events/tasks and clock times for untimed events, occasions, and document expiry). Those notification preferences are not shared with other family members.",
+            "Some preferences remain only on the current device and are not synced as family content: for example app language, onboarding completion, minimal counters for interstitial frequency, and reminder-schedule preferences (lead time for timed events/tasks and clock times for untimed events, occasions, and document expiry). Those notification preferences are not shared with other family members.",
           ],
         ],
       },
@@ -542,13 +542,13 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
       },
       {
         id: "ckshare",
-        heading: "7. Family sharing (CKShare)",
+        heading: "7. Family sharing",
         paragraphs: [
           [
-            "You can create a family space and invite participants through Apple sharing (CKShare). Roles and permissions (for example organizer/participant and edit rights) depend on the share configuration and lifecycle.",
+            "You can create a family space and invite participants with a 6-character invite code, after optional sign-in with Apple, Google, or Email Magic Link. Owner, editor, and viewer roles control who can edit content shared through Supabase.",
           ],
           [
-            "If you leave a shared space, revoke an invite, or iCloud is unavailable, access to shared content may change or stop. See also ",
+            "Earlier Apple spaces may still use iCloud/CloudKit and CKShare as legacy compatibility. If you leave a shared space, revoke an invite, or the network is unavailable, access to shared content may change or stop. See also ",
             { href: FAMILYPLUS_SUPPORT_EN_PATH, label: "Family Plus Support" },
             ".",
           ],
@@ -559,7 +559,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "8. Documents and attachments",
         paragraphs: [
           [
-            "You may store family documents and attachments. Attachments may be kept locally and, where the product supports it, synchronized through CloudKit.",
+            "You may store family documents and attachments. Attachments may be kept locally and, when sync is on, uploaded to the private Supabase family-attachments bucket. Legacy Apple spaces may still use CloudKit.",
           ],
           [
             "You remain responsible for not uploading unlawful content and for sharing sensitive documents only with appropriate participants. Document contents are not used by Family Plus for ad profiling.",
@@ -574,7 +574,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
             "Family Plus may use Apple local notification APIs for reminders related to events, tasks, occasions, and document expiry, according to in-app preferences and system permission.",
           ],
           [
-            "Reminder notifications are not advertising notifications. You can manage authorization, categories, and the reminder schedule from More → Control Center (what this device remembers) and in iOS Settings. Schedule preferences stay local on this iPhone: they are not synced with CloudKit and are not shared with the family.",
+            "Reminder notifications are not advertising notifications. You can manage authorization, categories, and the reminder schedule from More → Control Center (what this device remembers) and in iOS Settings. Schedule preferences stay local on this iPhone: they are not synced with Supabase or CloudKit and are not shared with the family.",
           ],
         ],
       },
@@ -608,7 +608,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
             ".",
           ],
           [
-            "Family content text and financial information you enter in Budget (account names, amounts, notes, transaction titles, documents, and similar) is not sent to AdMob as advertising payload. Ads are on-device presentation infrastructure, separate from domain/CloudKit models.",
+            "Family content text and financial information you enter in Budget (account names, amounts, notes, transaction titles, documents, and similar) is not sent to AdMob as advertising payload. Ads are on-device presentation infrastructure, separate from family content and Supabase sync.",
           ],
         ],
       },
@@ -669,7 +669,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "16. Third-party services",
         paragraphs: [
           [
-            "Apple: App Store, iCloud/CloudKit, system notifications, platform frameworks. Google: Mobile Ads / AdMob and UMP. We do not use Firebase Analytics for Family Plus in the configuration described here.",
+            "Apple: App Store, system notifications, platform frameworks and, for earlier Apple spaces, iCloud/CloudKit. Supabase: optional authentication, database, Realtime, and private attachment storage. Google: Mobile Ads / AdMob and UMP. We do not use Firebase Analytics for Family Plus in the configuration described here.",
           ],
         ],
       },
@@ -678,7 +678,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "17. Retention",
         paragraphs: [
           [
-            "Family content remains on device and, if synced, in iCloud/CloudKit associated with the relevant accounts for as long as you keep it or the share/iCloud state allows.",
+            "Family content remains on device and, if synced, in the Supabase project for the family space, for as long as you keep it or until you delete the account and data. Legacy Apple spaces may also remain in iCloud/CloudKit for as long as the share allows.",
           ],
           [
             "Local ad-frequency counters remain on device. Noisy advertising diagnostics are for development builds, not production logging.",
@@ -713,7 +713,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "20. Security",
         paragraphs: [
           [
-            "We apply reasonable product measures (local-first design, separation of advertising boundaries from family content, Apple frameworks). No system is risk-free. Protect the device and iCloud account.",
+            "We apply reasonable product measures (local-first design, separation of advertising boundaries from family content, Apple frameworks, and Supabase RLS policies). No system is risk-free. Protect the device and the accounts used to sign in.",
           ],
         ],
       },
@@ -731,7 +731,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
         heading: "22. International processing",
         paragraphs: [
           [
-            "Apple and Google may process information on infrastructure in multiple countries. Using iCloud and AdMob involves those infrastructures under each provider’s terms.",
+            "Apple, Google, and Supabase may process information on infrastructure in multiple countries. Using AdMob, and iCloud for legacy Apple spaces, involves those infrastructures under each provider’s terms.",
           ],
         ],
       },
@@ -745,7 +745,7 @@ function englishDocument(contactEmail: string): CieloStorieLegalDocument {
             ".",
           ],
           [
-            "For data processed independently by Apple or Google, use their channels. You may also contact your supervisory authority (in Italy, the Garante).",
+            "For data processed independently by Apple, Google, or Supabase, use their channels. You may also contact your supervisory authority (in Italy, the Garante).",
           ],
         ],
       },
